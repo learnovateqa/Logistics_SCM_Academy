@@ -9,7 +9,7 @@
   "Explain the bullwhip effect, its causes and how to reduce it."
  ],
  "handout": {
-  "intro": "Every decision in the supply chain starts with a view of the future. This session shows how to forecast demand, measure how wrong the forecast is, and agree one plan for the whole business.",
+  "intro": "Every decision in the supply chain starts with a view of the future. This session shows how to forecast demand, measure how wrong the forecast is, and agree one plan for the whole business. Every calculation is explained step by step, with a worked example and a double-check, using the same numbers as the slides.",
   "sections": [
    {
     "h": "1. Why planning matters",
@@ -68,101 +68,428 @@
     ]
    },
    {
-    "h": "3. Three simple forecasting methods",
+    "h": "3. The maths you need (it is simple)",
     "blocks": [
+     {
+      "p": "Every calculation in this session uses only **add, subtract, multiply and divide**. Use the calculator on your phone. Here is what the signs mean:"
+     },
      {
       "table": {
        "head": [
-        "Method",
-        "How it works",
-        "Example (sales: Jan 420, Feb 445, Mar 410)"
+        "Sign or word",
+        "Meaning",
+        "Example"
        ],
        "rows": [
         [
-         "Moving average (3 months)",
-         "Average of the last 3 periods",
-         "April = (420 + 445 + 410) ÷ 3 = **425**"
+         "÷",
+         "divide",
+         "1,275 ÷ 3 = 425"
         ],
         [
-         "Weighted moving average",
-         "Recent months count more (weights add up to 1)",
-         "April = 0.5×410 + 0.3×445 + 0.2×420 = **422.5**"
+         "×",
+         "multiply",
+         "0.5 × 410 = 205"
         ],
         [
-         "Exponential smoothing",
-         "New forecast = old forecast + α × (actual − old forecast)",
-         "Old forecast 430, actual 410, α = 0.3 → 430 + 0.3 × (−20) = **424**"
+         "α (alpha)",
+         "a number between 0 and 1 that you choose",
+         "α = 0.3 means 30%"
+        ],
+        [
+         "|error|",
+         "the error **without its sign**: a minus becomes a plus",
+         "|−20| = 20"
+        ],
+        [
+         "%",
+         "divide, then multiply by 100",
+         "20 ÷ 520 = 0.038 → 3.8%"
+        ],
+        [
+         "Error",
+         "actual − forecast",
+         "410 − 430 = −20"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "Two habits that stop most mistakes",
+       "text": "1. Write every step on a new line, like the examples below. 2. Always do the **double-check**: if the check gives a different answer, find the mistake before you continue."
+      }
+     }
+    ]
+   },
+   {
+    "h": "4. Method 1: moving average",
+    "blocks": [
+     {
+      "p": "**What it is:** the average of the last few months. We use it to forecast the next month. It is called “moving” because every new month you drop the oldest month and add the newest one."
+     },
+     {
+      "p": "**Formula in words:** add the last 3 months, then divide by 3."
+     },
+     {
+      "p": "**Example.** Laban sales at one Doha store: January 420 cartons, February 445, March 410. What is the forecast for April?"
+     },
+     {
+      "steps": [
+       "Add the last 3 months: 420 + 445 + 410 = **1,275**",
+       "Divide by 3: 1,275 ÷ 3 = **425**",
+       "April forecast = **425 cartons**"
+      ]
+     },
+     {
+      "callout": {
+       "title": "Double-check",
+       "text": "How far is each month from 425? January −5, February +20, March −15. Add them: −5 + 20 − 15 = **0** ✓. The distances from an average always add up to 0. If yours do not, the sum or the division is wrong."
+      }
+     },
+     {
+      "list": [
+       "**Use it when** demand is steady (water, bread, fresh milk at a mature store).",
+       "**Weakness:** every month counts the same, so it reacts slowly when demand changes.",
+       "**Common mistake:** adding ALL the months instead of the last 3, or including the month you are forecasting."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "5. Method 2: weighted moving average",
+    "blocks": [
+     {
+      "p": "**What it is:** an average where recent months count more, because they tell us more about next month."
+     },
+     {
+      "p": "**Formula in words:** multiply each month by its weight, then add the results. The weights must add up to 1."
+     },
+     {
+      "p": "**Example.** Same months. Weights: March (newest) 0.5, February 0.3, January (oldest) 0.2."
+     },
+     {
+      "steps": [
+       "Check the weights: 0.5 + 0.3 + 0.2 = **1.0** ✓",
+       "March: 0.5 × 410 = **205**",
+       "February: 0.3 × 445 = **133.5**",
+       "January: 0.2 × 420 = **84**",
+       "Add: 205 + 133.5 + 84 = **422.5 cartons**"
+      ]
+     },
+     {
+      "callout": {
+       "title": "Double-check",
+       "text": "Compare with the simple average (425). The weighted answer, 422.5, is **lower**, because March, the lowest month, now counts 50%. The weighted answer must always move **toward the newest month**. If it moves the other way, you put the big weight on the wrong month."
+      }
+     },
+     {
+      "list": [
+       "**Use it when** recent months matter more (for example, after a new store opened nearby).",
+       "**Common mistake:** giving 0.5 to the OLDEST month. The biggest weight always goes on the newest month."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "6. Method 3: exponential smoothing",
+    "blocks": [
+     {
+      "p": "**What it is:** take last month’s forecast and correct it by a part of the error. You only need two numbers: the old forecast and the actual."
+     },
+     {
+      "p": "**Formula:** new forecast = old forecast + α × (actual − old forecast)"
+     },
+     {
+      "table": {
+       "head": [
+        "Part",
+        "What it means"
+       ],
+       "rows": [
+        [
+         "Old forecast",
+         "What we said last month"
+        ],
+        [
+         "Actual − old forecast",
+         "The error: how wrong we were"
+        ],
+        [
+         "α (alpha)",
+         "How much we trust the newest month (0 to 1)"
+        ],
+        [
+         "New forecast",
+         "The old forecast, corrected by part of the error"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "**Example.** The forecast for March was 430 cartons. March actually sold 410. α = 0.3. What is the forecast for April?"
+     },
+     {
+      "steps": [
+       "Find the error: actual − old = 410 − 430 = **−20**",
+       "Multiply by α: 0.3 × (−20) = **−6**",
+       "Add to the old forecast: 430 + (−6) = **424**",
+       "April forecast = **424 cartons**"
+      ]
+     },
+     {
+      "callout": {
+       "title": "Double-check (a second way to calculate)",
+       "text": "(α × actual) + ((1 − α) × old) = (0.3 × 410) + (0.7 × 430) = 123 + 301 = **424** ✓. Same answer. In words: April is 30% of the new reality plus 70% of the old plan."
+      }
+     },
+     {
+      "p": "**Read the sign:** a negative error means the forecast was too high, so the new forecast goes **down**. A positive error means it was too low, so it goes **up**."
+     },
+     {
+      "p": "**Choosing α.** Sales jump from 100 to 140 and stay there. The error is +40."
+     },
+     {
+      "table": {
+       "head": [
+        "α",
+        "Adjustment",
+        "Next forecast",
+        "Meaning"
+       ],
+       "rows": [
+        [
+         "0.5 (high)",
+         "0.5 × 40 = 20",
+         "100 + 20 = **120**",
+         "Closes half the gap in one week; reacts fast but also jumps at random changes"
+        ],
+        [
+         "0.1 (low)",
+         "0.1 × 40 = 4",
+         "100 + 4 = **104**",
+         "Calm and stable, but slow to follow a real change"
         ]
        ]
       }
      },
      {
       "list": [
-       "A **high α** (for example 0.5) reacts quickly to change but jumps around.",
-       "A **low α** (for example 0.1) is stable but slow to follow a real change.",
-       "**Trend**: demand grows or falls steadily. **Seasonality**: the same pattern every year (summer, Ramadan, school start)."
+       "**Stable products** (water, rice): low α, about 0.1–0.2.",
+       "**Products that change fast** (fashion, promotions): higher α, about 0.3–0.5.",
+       "**Common mistake:** writing forecast − actual. The error is always **actual − forecast**."
       ]
-     },
-     {
-      "callout": {
-       "title": "Seasonal index",
-       "text": "If average monthly demand is 1,000 and June is usually 1,200, the June index is 1,200 ÷ 1,000 = **1.2**. Multiply the basic forecast by the index to get the June forecast."
-      }
      }
     ]
    },
    {
-    "h": "4. Measuring forecast error",
+    "h": "7. Seasons: the seasonal index",
     "blocks": [
      {
-      "p": "Every forecast is wrong. The question is **how wrong**, and **in which direction**."
+      "p": "**What it is:** a number that shows how much busier (or quieter) a month usually is than an average month."
      },
+     {
+      "p": "**Formula in words:** index = usual sales in that month ÷ sales in an average month. Then forecast = basic forecast × index."
+     },
+     {
+      "p": "**Example.** Bottled water in Doha: an average month sells 1,000 cases; a usual June sells 1,200. The basic forecast for next June is 1,050."
+     },
+     {
+      "steps": [
+       "Index: 1,200 ÷ 1,000 = **1.2**",
+       "June forecast: 1,050 × 1.2 = **1,260 cases**"
+      ]
+     },
+     {
+      "callout": {
+       "title": "Double-check",
+       "text": "An index of 1.2 means 20% busier. 20% of 1,050 = 0.2 × 1,050 = 210 extra cases, and 1,050 + 210 = **1,260** ✓. Or reverse it: 1,260 ÷ 1.2 = **1,050** ✓."
+      }
+     },
+     {
+      "list": [
+       "An index **above 1** = busier than average; **below 1** = quieter (0.9 = 10% quieter).",
+       "For **Ramadan**, use a Ramadan index in the same way. Ramadan moves about 11 days earlier each year, so check the calendar.",
+       "**Common mistake:** dividing by the index instead of multiplying. Ask: is this month busier? Then the forecast must go **up**."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "8. Which method when?",
+    "blocks": [
      {
       "table": {
        "head": [
-        "Measure",
-        "How to calculate",
-        "What it tells you"
+        "Method",
+        "Use it when…",
+        "Example"
        ],
        "rows": [
         [
-         "Error",
-         "Actual − forecast",
-         "Positive: the forecast was too low"
+         "Moving average",
+         "Demand is steady; you want a simple, calm forecast",
+         "Fresh milk at a mature store"
         ],
         [
-         "MAPE",
-         "Average of |error| ÷ actual × 100",
-         "Size of the error in %"
+         "Weighted moving average",
+         "Recent months matter more",
+         "Laban after a new store opened nearby"
         ],
         [
-         "Bias",
-         "Sum of errors (keep the + and − signs)",
-         "Is the forecast always too high or too low?"
+         "Exponential smoothing",
+         "Many products, updated every week",
+         "All products in a planning system"
         ],
         [
-         "MAD",
-         "Average of |error|",
-         "Size of the error in units"
-        ],
-        [
-         "Tracking signal",
-         "Sum of errors ÷ MAD",
-         "Outside about ±4: the forecast needs fixing"
+         "Seasonal index",
+         "The same peak or dip returns every year",
+         "Ramadan laban, summer water"
         ]
        ]
       }
      },
      {
-      "p": "Example: forecast 1,000, actual 1,100. Error = +100. Percentage error = 100 ÷ 1,100 = **9.1%**."
-     },
-     {
-      "p": "Set realistic targets: a stable product may be forecast within 5%, a volatile one only within 20–30%. Spend effort on **high-volume** products, where small improvements save the most money."
+      "p": "Try all of them with your own numbers on this website: **Tools → Forecast**. It shows each method and its error side by side. (The tool starts exponential smoothing from the first actual month, so its answer can differ a little from a calculation that starts from a given forecast. For workbook questions, calculate by hand.)"
      }
     ]
    },
    {
-    "h": "5. Sales and Operations Planning (S&OP)",
+    "h": "9. Measuring forecast error, step by step",
+    "blocks": [
+     {
+      "p": "Every forecast is wrong. The question is **how wrong**, and **in which direction**. **Error = actual − forecast.** Positive (+): the forecast was too LOW. Negative (−): the forecast was too HIGH."
+     },
+     {
+      "p": "**Example: four months.**"
+     },
+     {
+      "table": {
+       "head": [
+        "Month",
+        "Forecast",
+        "Actual",
+        "Error (actual − forecast)",
+        "|Error|",
+        "|Error| ÷ actual"
+       ],
+       "rows": [
+        [
+         "1",
+         "500",
+         "520",
+         "+20",
+         "20",
+         "3.8%"
+        ],
+        [
+         "2",
+         "520",
+         "500",
+         "−20",
+         "20",
+         "4.0%"
+        ],
+        [
+         "3",
+         "480",
+         "530",
+         "+50",
+         "50",
+         "9.4%"
+        ],
+        [
+         "4",
+         "510",
+         "540",
+         "+30",
+         "30",
+         "5.6%"
+        ],
+        [
+         "Total",
+         "",
+         "2,090",
+         "**+80**",
+         "**120**",
+         ""
+        ]
+       ]
+      }
+     },
+     {
+      "p": "**MAPE: how big is the error, in %?**"
+     },
+     {
+      "steps": [
+       "For each month, divide |error| by the actual and × 100 (last column of the table)",
+       "Add the four percentages: 3.8 + 4.0 + 9.4 + 5.6 = **22.8**",
+       "Divide by 4: 22.8 ÷ 4 = **5.7%**"
+      ]
+     },
+     {
+      "callout": {
+       "title": "Double-check MAPE",
+       "text": "Total |error| ÷ total actual = 120 ÷ 2,090 = 0.057 → **5.7%** ✓."
+      }
+     },
+     {
+      "p": "**Bias: always too high or too low?** Add the errors and KEEP the signs: +20 − 20 + 50 + 30 = **+80**. Positive, so the forecast is too LOW. On average +80 ÷ 4 = **+20** cartons a month."
+     },
+     {
+      "p": "**MAD: how many units off?** Add the errors WITHOUT signs and divide by the number of months: 120 ÷ 4 = **30 cartons**. Check: 30 × 4 = 120 ✓."
+     },
+     {
+      "p": "**Tracking signal: time to fix the forecast?** Bias ÷ MAD = 80 ÷ 30 = **2.7**. Inside ±4, so it is OK for now. Outside about ±4, the forecast is wrong in a regular way: rebuild it."
+     },
+     {
+      "callout": {
+       "title": "What it means",
+       "text": "The forecast is fairly accurate (about 6% off) but too low in 3 of 4 months. Raise it by about 20 cartons a month and keep watching the tracking signal."
+      }
+     },
+     {
+      "table": {
+       "head": [
+        "Measure",
+        "Question it answers",
+        "Use it to"
+       ],
+       "rows": [
+        [
+         "MAPE",
+         "How big is the error, in %?",
+         "Compare products and methods"
+        ],
+        [
+         "Bias",
+         "Always too high or too low?",
+         "Find optimism or pessimism"
+        ],
+        [
+         "MAD",
+         "How many units off?",
+         "Size the safety stock (Session 5)"
+        ],
+        [
+         "Tracking signal",
+         "Time to fix the forecast?",
+         "Act when it is outside about ±4"
+        ]
+       ]
+      }
+     },
+     {
+      "list": [
+       "**Common mistake 1:** forgetting to remove the minus sign for MAPE and MAD, so errors cancel out.",
+       "**Common mistake 2:** dividing by the forecast. In this course we always divide by the **actual**.",
+       "Realistic targets: a stable product may be forecast within about 5%, a volatile one only within 20–30%. Spend effort on **high-volume** products, where small improvements save the most money."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "10. Sales and Operations Planning (S&OP)",
     "blocks": [
      {
       "p": "S&OP is a **monthly meeting cycle** that matches what sales wants to sell with what operations can supply."
@@ -182,7 +509,7 @@
     ]
    },
    {
-    "h": "6. The bullwhip effect",
+    "h": "11. The bullwhip effect",
     "blocks": [
      {
       "p": "A small change in what customers buy becomes a **bigger and bigger change** in orders as you go upstream: from shop to wholesaler to distributor to factory. Like a whip, a small movement at the handle becomes a large movement at the end."
@@ -232,7 +559,7 @@
     ]
    },
    {
-    "h": "7. Market signals and production needs",
+    "h": "12. Market signals and MRP",
     "blocks": [
      {
       "list": [
@@ -245,17 +572,110 @@
      },
      {
       "p": "The demand plan becomes a **production and purchasing plan** through the **bill of materials (BOM)**: the list of parts in each product. This step is called **materials requirements planning (MRP)**. You will see it again in Session 7."
+     },
+     {
+      "p": "**MRP example.** The plan is 10,000 bottles of juice. The BOM for one bottle: 1 bottle, 1 cap, 1 label, 0.33 L juice. There are 2,500 caps in stock."
+     },
+     {
+      "steps": [
+       "Caps needed: 10,000 × 1 = **10,000**",
+       "Minus stock: 10,000 − 2,500 = **7,500**",
+       "Order **7,500 caps**"
+      ]
+     },
+     {
+      "callout": {
+       "title": "Double-check",
+       "text": "What we order + what we have = what we need: 7,500 + 2,500 = **10,000** ✓. A wrong forecast multiplies through every part: 1,000 bottles too many means 1,000 extra caps, labels and bottles and 330 L extra juice."
+      }
      }
     ]
    },
    {
-    "h": "8. AI and machine learning in forecasting",
+    "h": "13. AI and machine learning in forecasting",
     "blocks": [
      {
       "p": "Machine-learning models can use **hundreds of factors** at once: promotions, weekdays, weather, prices, holidays. They also learn from their own errors."
      },
      {
       "p": "But they need **clean, accurate data**, and they cannot predict an event they have never seen. Use AI as a sharp tool in the hands of a planner who understands the business, not as a replacement for judgement."
+     }
+    ]
+   },
+   {
+    "h": "14. Formula sheet",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "What",
+        "Formula",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Moving average (3 months)",
+         "(last 3 months added) ÷ 3",
+         "(420 + 445 + 410) ÷ 3 = 425"
+        ],
+        [
+         "Weighted moving average",
+         "Σ (sales × weight); weights add up to 1",
+         "205 + 133.5 + 84 = 422.5"
+        ],
+        [
+         "Exponential smoothing",
+         "old + α × (actual − old)",
+         "430 + 0.3 × (−20) = 424"
+        ],
+        [
+         "Seasonal index",
+         "season month ÷ average month",
+         "1,200 ÷ 1,000 = 1.2"
+        ],
+        [
+         "Seasonal forecast",
+         "basic forecast × index",
+         "1,050 × 1.2 = 1,260"
+        ],
+        [
+         "Error",
+         "actual − forecast",
+         "520 − 500 = +20"
+        ],
+        [
+         "MAPE",
+         "average of (|error| ÷ actual × 100)",
+         "5.7%"
+        ],
+        [
+         "Bias",
+         "sum of errors with signs",
+         "+80"
+        ],
+        [
+         "MAD",
+         "sum of |error| ÷ number of periods",
+         "120 ÷ 4 = 30"
+        ],
+        [
+         "Tracking signal",
+         "bias ÷ MAD (act outside about ±4)",
+         "80 ÷ 30 = 2.7"
+        ],
+        [
+         "MRP",
+         "demand × BOM − stock",
+         "10,000 − 2,500 = 7,500"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "Keep it",
+       "text": "Copy this table into your own formula sheet. You will add stock formulas in Session 5 and use the sheet in the midterm (Session 6)."
+      }
      }
     ]
    }
