@@ -534,7 +534,7 @@
       "why": "4,600 + 0.3 × (4,500 − 4,600) = 4,570"
      }
     ],
-    "slide": "12–17"
+    "slide": "12–22"
    },
    {
     "id": "T3",
@@ -571,7 +571,7 @@
       "why": "(10 + 20 + 30 + 10) ÷ 4 = 17.5"
      }
     ],
-    "slide": "19–21"
+    "slide": "24–28"
    },
    {
     "id": "T4",
@@ -605,7 +605,7 @@
       "answer": "Bias"
      }
     ],
-    "slide": 20
+    "slide": 25
    },
    {
     "id": "T5",
@@ -629,7 +629,7 @@
       "text": "Executive meeting: leaders decide one plan"
      }
     ],
-    "slide": 24
+    "slide": 31
    },
    {
     "id": "T6",
@@ -670,7 +670,7 @@
       "answer": "Cure"
      }
     ],
-    "slide": 30
+    "slide": 37
    },
    {
     "id": "T7",
@@ -703,7 +703,7 @@
       "answer": "The list of all parts and materials needed to make one product."
      }
     ],
-    "slide": 35
+    "slide": 43
    }
   ],
   "written": [
@@ -713,7 +713,7 @@
     "title": "Name the forecast problem",
     "prompt": "The sales team’s forecasts were too high in 9 of the last 12 months. What is this problem called? Give two possible causes and one way to fix it.",
     "frame": "Think about how sales people are measured.",
-    "slide": 22
+    "slide": 29
    },
    {
     "id": "B",
@@ -721,7 +721,7 @@
     "title": "The bullwhip effect in Qatar",
     "prompt": "Explain the bullwhip effect in your own words, using a supply chain in Qatar (for example: supermarket → wholesaler → importer → overseas factory).",
     "frame": "Start with a small change at the supermarket.",
-    "slide": 28
+    "slide": 35
    },
    {
     "id": "C",
@@ -729,7 +729,7 @@
     "title": "The Ramadan S&OP meeting",
     "prompt": "Ramadan is coming. Which departments should meet in S&OP, and what should each one bring to the meeting?",
     "frame": "Sales, marketing, operations, procurement, logistics, finance.",
-    "slide": 25
+    "slide": 32
    }
   ]
  },
