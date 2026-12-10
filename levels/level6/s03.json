@@ -459,7 +459,7 @@
       "text": "Pay after matching PO, GRN and invoice"
      }
     ],
-    "slide": 6
+    "slide": 3
    },
    {
     "id": "T2",
@@ -492,7 +492,7 @@
       "answer": "Do not pay yet"
      }
     ],
-    "slide": 7
+    "slide": 4
    },
    {
     "id": "T3",
@@ -531,7 +531,7 @@
       "answer": "Routine"
      }
     ],
-    "slide": 8
+    "slide": 5
    },
    {
     "id": "T4",
@@ -558,7 +558,7 @@
       "why": "0.3 × 4 + 0.5 × 3 + 0.2 × 5 = 1.2 + 1.5 + 1.0 = 3.7"
      }
     ],
-    "slide": "9–10"
+    "slide": "8–9"
    },
    {
     "id": "T5",
@@ -588,7 +588,7 @@
       "why": "18,400 + 1,200 + 60 × 15 = 20,500"
      }
     ],
-    "slide": "12–13"
+    "slide": "11–12"
    },
    {
     "id": "T6",
@@ -621,7 +621,7 @@
       "answer": "Something you give in return for something you get"
      }
     ],
-    "slide": 26
+    "slide": 18
    }
   ],
   "written": [
@@ -631,7 +631,7 @@
     "title": "Kraljic in a Qatar company",
     "prompt": "Name one purchase for each Kraljic group (routine, leverage, bottleneck, strategic) for a company you know in Qatar. Say how you would manage each one.",
     "frame": "Example: a hospital, a supermarket chain or a construction company.",
-    "slide": 8
+    "slide": 6
    },
    {
     "id": "B",
@@ -639,7 +639,7 @@
     "title": "Plan a negotiation",
     "prompt": "You must renew a contract with your main packaging supplier, who wants a 6% price increase. Plan the negotiation: your BATNA, your opening position and two concessions you could trade.",
     "frame": "What could you give the supplier that costs you little?",
-    "slide": 17
+    "slide": 13
    },
    {
     "id": "C",
@@ -647,7 +647,7 @@
     "title": "Design a supplier scorecard",
     "prompt": "Design a simple supplier scorecard with four measures. For each one, write exactly how you will measure it.",
     "frame": "Define 'on time' precisely.",
-    "slide": 22
+    "slide": 16
    }
   ]
  },
