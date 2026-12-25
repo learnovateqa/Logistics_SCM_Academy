@@ -1,0 +1,1012 @@
+{
+ "n": 1,
+ "goals": [
+  "Name the key players in a supply chain and say what each one does.",
+  "Explain the three core functions: procurement, operations and logistics (inbound and outbound).",
+  "Calculate customer surplus, business surplus and supply chain surplus, step by step.",
+  "Describe the three flows (products, money, information) in both directions.",
+  "Explain how supply chain management is organised: strategy and planning, operations (PMDR) and performance drivers (FIIPPP).",
+  "Define supply chain management in your own words."
+ ],
+ "handout": {
+  "intro": "A supply chain is every organisation and step that brings a product to the customer. This session gives you the players, the core functions, the goal (value) and the map we will follow for the whole course.",
+  "sections": [
+   {
+    "h": "1. A supply chain story: one cup of karak",
+    "blocks": [
+     {
+      "p": "Think about a cup of karak tea from a café in Doha. Before you can drink it, many organisations do their part."
+     },
+     {
+      "steps": [
+       "**Find suppliers.** The café owner finds companies that sell tea leaves, milk, sugar, spices and paper cups.",
+       "**Buy the materials.** The owner orders the right amounts at a good price and the right quality.",
+       "**Receive deliveries.** The tea, milk and cups arrive at the café on time, so nothing runs out.",
+       "**Make the product.** Staff brew the karak the same way every time.",
+       "**Sell and deliver.** Customers buy at the counter, or a delivery app brings the cup to their door.",
+       "**Listen and improve.** If customers complain (too sweet, cold on arrival), the café changes the recipe, the supplier or the delivery method."
+      ]
+     },
+     {
+      "p": "All of these steps, and all the organisations involved, form one **supply chain**. **Supply chain management (SCM)** means planning, organising and controlling these steps so that the business keeps its costs under control and its customers happy."
+     },
+     {
+      "callout": {
+       "title": "The chain in one line",
+       "text": "**Suppliers → Business → Distributors → Retailers → Customers**. Products move to the right. Money and feedback come back to the left."
+      }
+     }
+    ]
+   },
+   {
+    "h": "2. The key players",
+    "blocks": [
+     {
+      "p": "No business can run its supply chain alone. These six players work together."
+     },
+     {
+      "table": {
+       "head": [
+        "Player",
+        "What they do",
+        "Doha example"
+       ],
+       "rows": [
+        [
+         "**Supplier**",
+         "Provides raw materials, parts and services the business needs, at the agreed quality and on time.",
+         "A dairy farm that supplies fresh milk"
+        ],
+        [
+         "**Manufacturer / business**",
+         "Turns raw materials into finished products or services, using people, machines and technology.",
+         "A juice factory in the industrial area"
+        ],
+        [
+         "**Wholesaler / distributor**",
+         "Buys in bulk from the business and moves products to many retailers. Often stores stock too.",
+         "A food distributor that supplies 200 shops"
+        ],
+        [
+         "**Retailer**",
+         "Sells to the end customer in a store or online. Decides display, price offers and service.",
+         "A hypermarket or an online grocery app"
+        ],
+        [
+         "**Logistics provider (3PL)**",
+         "A specialist company that transports, stores or handles goods for others.",
+         "A company that runs a cold-store warehouse and delivery trucks"
+        ],
+        [
+         "**Customer**",
+         "The person or organisation that buys and uses the product. Their demand starts everything.",
+         "A family doing its weekly shopping"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "Remember",
+       "text": "**The customer drives the whole chain.** If customers stop buying, every player upstream feels it, from the retailer back to the farm."
+      }
+     }
+    ]
+   },
+   {
+    "h": "3. Three core functions",
+    "blocks": [
+     {
+      "p": "Inside a business, three functions do most of the supply chain work."
+     },
+     {
+      "table": {
+       "head": [
+        "Function",
+        "Main question",
+        "Goal"
+       ],
+       "rows": [
+        [
+         "**Procurement** (also called sourcing or purchasing)",
+         "What do we buy, from whom, and at what price?",
+         "Get what the business needs at the lowest total cost **without losing quality**."
+        ],
+        [
+         "**Operations** (production)",
+         "How do we turn inputs into products?",
+         "Add value efficiently: scheduling, capacity, quality control and improvement."
+        ],
+        [
+         "**Logistics**",
+         "How do we move and store goods?",
+         "Transport, warehousing and distribution, both into and out of the business."
+        ]
+       ]
+      }
+     },
+     {
+      "p": "Logistics has two directions:"
+     },
+     {
+      "list": [
+       "**Inbound logistics**: goods coming **in** from suppliers to the business. Example: bottles and fruit delivered to the juice factory.",
+       "**Outbound logistics**: goods going **out** from the business towards customers. Example: cartons of juice sent from the factory to the distributor."
+      ]
+     },
+     {
+      "callout": {
+       "title": "Quick test",
+       "text": "Ask: **is the truck coming to us, or leaving us?** Coming to us = inbound. Leaving us = outbound."
+      }
+     }
+    ]
+   },
+   {
+    "h": "4. The goal: create value",
+    "blocks": [
+     {
+      "p": "SCM is more than buying, making and moving. Its real goal is to create the **most value** for the customer and the business together. We measure this with three simple numbers."
+     },
+     {
+      "table": {
+       "head": [
+        "Word",
+        "Meaning"
+       ],
+       "rows": [
+        [
+         "**Customer value**",
+         "What the product is worth **to the customer**: the most they would happily pay for it."
+        ],
+        [
+         "**Price**",
+         "What the customer actually pays."
+        ],
+        [
+         "**Supply chain cost**",
+         "Everything it costs to buy, make, store, move and sell the product."
+        ]
+       ]
+      }
+     },
+     {
+      "table": {
+       "head": [
+        "Surplus",
+        "Formula",
+        "Who gains"
+       ],
+       "rows": [
+        [
+         "**Customer surplus**",
+         "Customer value − Price",
+         "The customer"
+        ],
+        [
+         "**Business surplus** (profit)",
+         "Price − Supply chain cost",
+         "The business"
+        ],
+        [
+         "**Supply chain surplus**",
+         "Customer value − Supply chain cost",
+         "Everyone in the chain"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "The key idea",
+       "text": "**Supply chain surplus = customer surplus + business surplus.** The price only decides how the surplus is shared. To make the whole surplus bigger, you must **raise customer value** or **lower supply chain cost**."
+      }
+     }
+    ]
+   },
+   {
+    "h": "5. Worked example, step by step",
+    "blocks": [
+     {
+      "p": "A family buys an air fryer from an electronics store in Doha. They feel it is worth **QAR 400**. They pay **QAR 300**. Making, shipping, storing and selling one air fryer costs the supply chain **QAR 220**."
+     },
+     {
+      "steps": [
+       "**Customer surplus** = value − price = 400 − 300 = **QAR 100**. The family feels they got a good deal.",
+       "**Business surplus** = price − cost = 300 − 220 = **QAR 80**. This is the profit on one unit.",
+       "**Supply chain surplus** = value − cost = 400 − 220 = **QAR 180**. This is the total value created."
+      ]
+     },
+     {
+      "callout": {
+       "title": "Double-check",
+       "text": "Customer surplus + business surplus should equal supply chain surplus: 100 + 80 = **180**. ✓"
+      }
+     },
+     {
+      "p": "**What if the business cuts cost too far?** It buys cheaper parts and the cost falls to QAR 180, but the air fryer breaks easily, so customers now value it at only QAR 320. Supply chain surplus = 320 − 180 = **QAR 140**. It went **down** from 180, even though cost fell."
+     },
+     {
+      "p": "**What if the business raises the price?** If the price goes up to QAR 380, business surplus rises to 160 but customer surplus falls to 20. The total stays 180, but customers may stop buying and tell their friends."
+     },
+     {
+      "list": [
+       "**Common mistake 1:** using the price instead of the value in the supply chain surplus. The price is not in that formula.",
+       "**Common mistake 2:** thinking the lowest cost is always best. Cost and value must be balanced.",
+       "**Common mistake 3:** forgetting the units. Always write the currency (QAR)."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "6. What is supply chain management?",
+    "blocks": [
+     {
+      "callout": {
+       "title": "Definition",
+       "text": "**Supply chain management** is planning, making and delivering goods and services by managing procurement, operations and logistics, so that customers get the most value and the business earns a healthy surplus."
+      }
+     },
+     {
+      "p": "Notice three parts in this definition: **what we do** (plan, make, deliver), **how we do it** (procurement, operations, logistics) and **why** (value for the customer and surplus for the business)."
+     }
+    ]
+   },
+   {
+    "h": "7. Three flows, in both directions",
+    "blocks": [
+     {
+      "p": "Three things move through every supply chain. Each can move **forward** (towards the customer) or **backward** (towards the business)."
+     },
+     {
+      "table": {
+       "head": [
+        "Flow",
+        "Forward: business → customer",
+        "Backward: customer → business"
+       ],
+       "rows": [
+        [
+         "**Products / services**",
+         "The factory sends juice to shops; customers buy it.",
+         "A customer returns a faulty kettle; it goes back to the store and then to the maker. This is the **reverse supply chain**."
+        ],
+        [
+         "**Money**",
+         "Refunds paid back to the customer after a return.",
+         "The customer pays the shop; the money travels back up the chain to the maker."
+        ],
+        [
+         "**Information**",
+         "New product news, offers, delivery times, tracking updates.",
+         "Orders, feedback, complaints and reviews."
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "Why partners matter",
+       "text": "Distributors, retailers and logistics providers sit in the middle of all three flows. If one partner fails (a late payment, a lost order, a wrong delivery), the flows stop for everyone."
+      }
+     }
+    ]
+   },
+   {
+    "h": "8. How SCM is organised: the big map",
+    "blocks": [
+     {
+      "p": "We can group all supply chain work into three layers. This map is also the map of our course."
+     },
+     {
+      "table": {
+       "head": [
+        "Layer",
+        "What it covers",
+        "Short name"
+       ],
+       "rows": [
+        [
+         "**1. Strategy and planning**",
+         "**Strategy** sets the direction: what kind of supply chain we need to compete (for example, lowest cost or fastest service), and how the network is designed. **Planning** turns strategy into numbers: demand forecasts, production plans and distribution plans.",
+         "Plan"
+        ],
+        [
+         "**2. Operations**",
+         "The daily work: **Procure** (buy), **Make** (produce), **Deliver** (store and move to customers), **Return** (take products back).",
+         "**PMDR**"
+        ],
+        [
+         "**3. Performance drivers**",
+         "The things that make operations work better: **Facilities, Inventory, Information, Pricing, Projects, People**.",
+         "**FIIPPP**"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "Strategy guides everything below it. Example: a business with a **lean** strategy (cut waste and cost) will buy carefully, produce only what is needed, and keep stock low at every step."
+     }
+    ]
+   },
+   {
+    "h": "9. The six performance drivers",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "Driver",
+        "What it means",
+        "Example"
+       ],
+       "rows": [
+        [
+         "**Facilities**",
+         "Factories, warehouses and distribution centres: where they are and how big they are.",
+         "A warehouse near Hamad Port cuts transport time."
+        ],
+        [
+         "**Inventory**",
+         "All the stock a business holds. Too much costs money; too little causes stockouts.",
+         "Holding enough water bottles for summer."
+        ],
+        [
+         "**Information**",
+         "The data used to decide and to coordinate partners.",
+         "Sales data used to forecast next month."
+        ],
+        [
+         "**Pricing**",
+         "How prices are set, and how they change demand and cost.",
+         "A Ramadan offer increases orders."
+        ],
+        [
+         "**Projects**",
+         "Planned changes that improve the supply chain.",
+         "Moving to a new warehouse system."
+        ],
+        [
+         "**People**",
+         "The skills, training and motivation of the team.",
+         "Training pickers to use scanners."
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "Memory aid",
+       "text": "**PMDR** = what we do every day (Procure, Make, Deliver, Return). **FIIPPP** = what makes it work better (Facilities, Inventory, Information, Pricing, Projects, People)."
+      }
+     }
+    ]
+   },
+   {
+    "h": "10. Our course map",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "Sessions",
+        "Layer",
+        "Topics"
+       ],
+       "rows": [
+        [
+         "1–3",
+         "Strategy and planning",
+         "What SCM is, strategy, planning and forecasting"
+        ],
+        [
+         "4–5",
+         "Operations and drivers",
+         "Procurement, inventory"
+        ],
+        [
+         "6",
+         "Midterm exam",
+         "Sessions 1 to 5"
+        ],
+        [
+         "7–8",
+         "Operations",
+         "Making products, delivering to customers"
+        ],
+        [
+         "9–11",
+         "Drivers and operations",
+         "Facilities and information, returns and pricing, projects and people"
+        ],
+        [
+         "12",
+         "Final exam",
+         "The whole course"
+        ]
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "terms": [
+  {
+   "term": "Supply chain",
+   "meaning": "All the organisations and steps that bring a product from raw materials to the customer.",
+   "example": "Tea farm → importer → café → customer."
+  },
+  {
+   "term": "Supply chain management (SCM)",
+   "meaning": "Planning, organising and controlling the supply chain to give customers value and the business a surplus.",
+   "example": "Choosing suppliers, production and delivery for a juice brand."
+  },
+  {
+   "term": "Supplier",
+   "meaning": "A company that provides materials, parts or services to the business.",
+   "example": "A dairy farm that supplies milk."
+  },
+  {
+   "term": "Manufacturer",
+   "meaning": "A business that turns raw materials into finished products.",
+   "example": "A juice factory."
+  },
+  {
+   "term": "Distributor (wholesaler)",
+   "meaning": "Buys in bulk from the business and supplies many retailers.",
+   "example": "A food distributor serving 200 shops."
+  },
+  {
+   "term": "Retailer",
+   "meaning": "Sells products to the end customer, in a store or online.",
+   "example": "A hypermarket."
+  },
+  {
+   "term": "Third-party logistics provider (3PL)",
+   "meaning": "A specialist company that transports, stores or handles goods for others.",
+   "example": "A company running a cold store and trucks."
+  },
+  {
+   "term": "Customer",
+   "meaning": "The person or organisation that buys and uses the product.",
+   "example": "A family buying groceries."
+  },
+  {
+   "term": "Procurement",
+   "meaning": "Buying the materials and services the business needs, at the right cost and quality.",
+   "example": "Getting quotes from three cup suppliers."
+  },
+  {
+   "term": "Operations",
+   "meaning": "The work of turning inputs into finished products or services.",
+   "example": "Brewing and packing juice."
+  },
+  {
+   "term": "Logistics",
+   "meaning": "Moving and storing goods, into and out of the business.",
+   "example": "Trucks and warehouses."
+  },
+  {
+   "term": "Inbound logistics",
+   "meaning": "Moving goods from suppliers into the business.",
+   "example": "Fruit delivered to the factory."
+  },
+  {
+   "term": "Outbound logistics",
+   "meaning": "Moving finished goods from the business towards customers.",
+   "example": "Juice sent to the distributor."
+  },
+  {
+   "term": "Customer value",
+   "meaning": "What a product is worth to the customer: the most they would happily pay.",
+   "example": "An air fryer worth QAR 400 to a family."
+  },
+  {
+   "term": "Customer surplus",
+   "meaning": "Customer value minus the price paid.",
+   "example": "400 − 300 = QAR 100."
+  },
+  {
+   "term": "Business surplus",
+   "meaning": "Price minus supply chain cost: the profit on each unit.",
+   "example": "300 − 220 = QAR 80."
+  },
+  {
+   "term": "Supply chain surplus",
+   "meaning": "Customer value minus supply chain cost. It equals customer surplus plus business surplus.",
+   "example": "400 − 220 = QAR 180."
+  },
+  {
+   "term": "Reverse supply chain",
+   "meaning": "Products moving back from the customer to the business, for example returns.",
+   "example": "A faulty kettle sent back to the maker."
+  },
+  {
+   "term": "PMDR",
+   "meaning": "The four supply chain operations: Procure, Make, Deliver, Return.",
+   "example": "Buy fruit, make juice, deliver it, take back damaged cartons."
+  },
+  {
+   "term": "FIIPPP",
+   "meaning": "The six performance drivers: Facilities, Inventory, Information, Pricing, Projects, People.",
+   "example": "A better warehouse location (Facilities)."
+  },
+  {
+   "term": "Supply chain strategy",
+   "meaning": "The long-term direction: what kind of supply chain the business needs to compete.",
+   "example": "A lean, low-cost strategy."
+  },
+  {
+   "term": "Supply chain planning",
+   "meaning": "Turning strategy into plans: forecasts, production and distribution plans.",
+   "example": "Forecasting Ramadan demand."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who is usually the **first** player in a supply chain?",
+   "options": [
+    "Retailer",
+    "Supplier",
+    "Customer",
+    "Distributor"
+   ],
+   "answer": 1,
+   "why": "Suppliers provide the raw materials and parts that start the chain."
+  },
+  {
+   "q": "A company buys juice in bulk from a factory and supplies 200 small shops. What is it?",
+   "options": [
+    "A retailer",
+    "A supplier",
+    "A distributor (wholesaler)",
+    "A 3PL"
+   ],
+   "answer": 2,
+   "why": "A distributor buys in bulk from the business and supplies many retailers."
+  },
+  {
+   "q": "What does a third-party logistics provider (3PL) do?",
+   "options": [
+    "Sells to the end customer",
+    "Makes the product",
+    "Transports, stores or handles goods for other companies",
+    "Sets the price"
+   ],
+   "answer": 2,
+   "why": "A 3PL is a specialist that provides transport, warehousing and handling for others."
+  },
+  {
+   "q": "Fruit is delivered from the farm to the juice factory. This is…",
+   "options": [
+    "Outbound logistics",
+    "Inbound logistics",
+    "Reverse supply chain",
+    "Retail"
+   ],
+   "answer": 1,
+   "why": "Goods coming in from suppliers to the business are inbound logistics."
+  },
+  {
+   "q": "Which function aims to buy what the business needs at the lowest cost without losing quality?",
+   "options": [
+    "Procurement",
+    "Operations",
+    "Outbound logistics",
+    "Pricing"
+   ],
+   "answer": 0,
+   "why": "Procurement (sourcing, purchasing) buys materials and services at the right cost and quality."
+  },
+  {
+   "q": "A customer values a product at QAR 500 and pays QAR 350. What is the customer surplus?",
+   "options": [
+    "QAR 850",
+    "QAR 350",
+    "QAR 150",
+    "QAR 500"
+   ],
+   "answer": 2,
+   "why": "Customer surplus = value − price = 500 − 350 = QAR 150."
+  },
+  {
+   "q": "Price QAR 350, supply chain cost QAR 270. What is the business surplus?",
+   "options": [
+    "QAR 80",
+    "QAR 620",
+    "QAR 270",
+    "QAR 230"
+   ],
+   "answer": 0,
+   "why": "Business surplus = price − cost = 350 − 270 = QAR 80."
+  },
+  {
+   "q": "Which formula gives the supply chain surplus?",
+   "options": [
+    "Price − cost",
+    "Customer value − supply chain cost",
+    "Customer value − price",
+    "Price + cost"
+   ],
+   "answer": 1,
+   "why": "Supply chain surplus = customer value − supply chain cost. The price is not in it."
+  },
+  {
+   "q": "When a customer pays a shop, in which direction does the money flow?",
+   "options": [
+    "From the business to the customer",
+    "It does not move",
+    "Back up the chain, from the customer towards the business",
+    "Only between suppliers"
+   ],
+   "answer": 2,
+   "why": "Payments travel from the customer back through the retailer and distributor to the business."
+  },
+  {
+   "q": "What does PMDR stand for?",
+   "options": [
+    "Plan, Make, Deliver, Return",
+    "Procure, Make, Deliver, Return",
+    "Price, Market, Demand, Retail",
+    "Procure, Move, Distribute, Repair"
+   ],
+   "answer": 1,
+   "why": "PMDR = the four operations: Procure, Make, Deliver, Return."
+  },
+  {
+   "q": "Which of these is a **performance driver** (FIIPPP), not an operation?",
+   "options": [
+    "Make",
+    "Deliver",
+    "Inventory",
+    "Procure"
+   ],
+   "answer": 2,
+   "why": "Inventory is a driver. Procure, Make, Deliver and Return are operations."
+  },
+  {
+   "q": "A business cuts cost by using cheap parts, and customers now value the product much less. What usually happens to supply chain surplus?",
+   "options": [
+    "It always rises",
+    "It can fall, because value drops more than cost",
+    "It stays the same",
+    "It becomes the price"
+   ],
+   "answer": 1,
+   "why": "Surplus = value − cost. If value falls more than cost, the surplus falls."
+  }
+ ],
+ "workbook": {
+  "intro": "Every task follows the Session 1 slides. Tap your answers, then press Check. Your first check is your score. Then write tasks A to C and submit.",
+  "tasks": [
+   {
+    "id": "T1",
+    "type": "pick",
+    "slide": 4,
+    "stage": "Plan",
+    "title": "Who is who?",
+    "intro": "Which **key player** is each one?",
+    "options": [
+     "Supplier",
+     "Manufacturer",
+     "Distributor",
+     "Retailer",
+     "3PL",
+     "Customer"
+    ],
+    "items": [
+     {
+      "text": "A farm that sells fresh dates to a date-paste factory",
+      "answer": "Supplier"
+     },
+     {
+      "text": "The factory that turns the dates into date paste",
+      "answer": "Manufacturer"
+     },
+     {
+      "text": "A company that buys the paste in bulk and supplies 150 bakeries and shops",
+      "answer": "Distributor"
+     },
+     {
+      "text": "A supermarket that sells jars of date paste to shoppers",
+      "answer": "Retailer"
+     },
+     {
+      "text": "A company paid to store the jars in its warehouse and deliver them",
+      "answer": "3PL"
+     },
+     {
+      "text": "A family that buys a jar for breakfast",
+      "answer": "Customer"
+     }
+    ]
+   },
+   {
+    "id": "T2",
+    "type": "pick",
+    "slide": 6,
+    "stage": "Source",
+    "title": "Which core function?",
+    "intro": "Is each task **procurement**, **operations** or **logistics**?",
+    "options": [
+     "Procurement",
+     "Operations",
+     "Logistics"
+    ],
+    "items": [
+     {
+      "text": "Comparing prices from three cup suppliers",
+      "answer": "Procurement"
+     },
+     {
+      "text": "Scheduling the bottling line for next week",
+      "answer": "Operations"
+     },
+     {
+      "text": "Booking a truck to take cartons to the distributor",
+      "answer": "Logistics"
+     },
+     {
+      "text": "Agreeing quality standards in a supplier contract",
+      "answer": "Procurement"
+     },
+     {
+      "text": "Checking the quality of juice before it is packed",
+      "answer": "Operations"
+     },
+     {
+      "text": "Storing pallets in a warehouse",
+      "answer": "Logistics"
+     }
+    ]
+   },
+   {
+    "id": "T3",
+    "type": "pick",
+    "slide": 7,
+    "stage": "Deliver",
+    "title": "Inbound or outbound?",
+    "intro": "You work at a bakery factory. Is each movement **inbound** or **outbound** logistics?",
+    "options": [
+     "Inbound",
+     "Outbound"
+    ],
+    "items": [
+     {
+      "text": "Flour delivered from the mill",
+      "answer": "Inbound"
+     },
+     {
+      "text": "Bread sent to a hypermarket",
+      "answer": "Outbound"
+     },
+     {
+      "text": "Packaging bags arriving from a supplier",
+      "answer": "Inbound"
+     },
+     {
+      "text": "A van taking cakes to a café",
+      "answer": "Outbound"
+     },
+     {
+      "text": "A new oven delivered by its maker",
+      "answer": "Inbound"
+     }
+    ]
+   },
+   {
+    "id": "T4",
+    "type": "calc",
+    "slide": 10,
+    "stage": "Make",
+    "title": "Calculate the surplus",
+    "intro": "Type the answer as a number in QAR (no commas needed).",
+    "items": [
+     {
+      "text": "Customer value QAR 400, price QAR 300. What is the customer surplus?",
+      "answer": 100,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "Customer surplus = value − price = 400 − 300 = 100"
+     },
+     {
+      "text": "Price QAR 300, supply chain cost QAR 220. What is the business surplus?",
+      "answer": 80,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "Business surplus = price − cost = 300 − 220 = 80"
+     },
+     {
+      "text": "Customer value QAR 400, supply chain cost QAR 220. What is the supply chain surplus?",
+      "answer": 180,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "Supply chain surplus = value − cost = 400 − 220 = 180 (check: 100 + 80 = 180)"
+     },
+     {
+      "text": "A water dispenser: value QAR 900, price QAR 750, cost QAR 600. What is the supply chain surplus?",
+      "answer": 300,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "900 − 600 = 300 (check: customer 150 + business 150 = 300)"
+     },
+     {
+      "text": "Customer surplus is QAR 50 and business surplus is QAR 70. What is the supply chain surplus?",
+      "answer": 120,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "Supply chain surplus = customer surplus + business surplus = 50 + 70 = 120"
+     },
+     {
+      "text": "The air fryer maker cuts cost to QAR 180, but customers now value it at only QAR 320. What is the new supply chain surplus?",
+      "answer": 140,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "320 − 180 = 140. It fell from 180, so the cost cut destroyed value."
+     }
+    ]
+   },
+   {
+    "id": "T5",
+    "type": "pick",
+    "slide": 12,
+    "stage": "Deliver",
+    "title": "Which flow?",
+    "intro": "Is each example a flow of **products**, **money** or **information**?",
+    "options": [
+     "Products",
+     "Money",
+     "Information"
+    ],
+    "items": [
+     {
+      "text": "A shop pays the distributor for last month’s orders",
+      "answer": "Money"
+     },
+     {
+      "text": "A truck delivers 300 cartons of milk",
+      "answer": "Products"
+     },
+     {
+      "text": "A customer writes a review about late delivery",
+      "answer": "Information"
+     },
+     {
+      "text": "A faulty phone is sent back to the store",
+      "answer": "Products"
+     },
+     {
+      "text": "A refund goes back to the customer’s card",
+      "answer": "Money"
+     },
+     {
+      "text": "The factory announces a new flavour to retailers",
+      "answer": "Information"
+     }
+    ]
+   },
+   {
+    "id": "T6",
+    "type": "pick",
+    "slide": 16,
+    "stage": "Return",
+    "title": "Sort into PMDR",
+    "intro": "A water bottling company in Qatar. Which **operation** is each activity?",
+    "options": [
+     "Procure",
+     "Make",
+     "Deliver",
+     "Return"
+    ],
+    "items": [
+     {
+      "text": "Buying plastic for bottles",
+      "answer": "Procure"
+     },
+     {
+      "text": "Filling and capping bottles",
+      "answer": "Make"
+     },
+     {
+      "text": "Sending pallets to supermarkets",
+      "answer": "Deliver"
+     },
+     {
+      "text": "Collecting damaged cartons from a shop",
+      "answer": "Return"
+     },
+     {
+      "text": "Signing a contract with a cap supplier",
+      "answer": "Procure"
+     },
+     {
+      "text": "Delivering 20-litre bottles to offices",
+      "answer": "Deliver"
+     }
+    ]
+   },
+   {
+    "id": "T7",
+    "type": "match",
+    "slide": 17,
+    "stage": "Plan",
+    "title": "Match the performance driver",
+    "intro": "Choose the **FIIPPP** driver for each example.",
+    "items": [
+     {
+      "text": "Opening a warehouse near Hamad Port",
+      "answer": "Facilities"
+     },
+     {
+      "text": "Holding extra water bottles for summer",
+      "answer": "Inventory"
+     },
+     {
+      "text": "Using sales data to plan next month",
+      "answer": "Information"
+     },
+     {
+      "text": "A Ramadan discount to increase orders",
+      "answer": "Pricing"
+     },
+     {
+      "text": "A six-month change to a new warehouse system",
+      "answer": "Projects"
+     },
+     {
+      "text": "Training drivers on safe loading",
+      "answer": "People"
+     }
+    ]
+   }
+  ],
+  "written": [
+   {
+    "id": "A",
+    "slide": 4,
+    "title": "Map a supply chain you know",
+    "prompt": "Choose a product you know well (from your work or daily life). Name one real or typical company for each player: supplier, manufacturer, distributor, retailer, logistics provider and customer.",
+    "frame": "“Product: ___. Supplier: ___ / Manufacturer: ___ / Distributor: ___ / Retailer: ___ / Logistics provider: ___ / Customer: ___”"
+   },
+   {
+    "id": "B",
+    "slide": "10–11",
+    "title": "Value and surplus",
+    "prompt": "Choose a product you bought recently. Estimate its value to you, the price you paid and a guess of its supply chain cost. Calculate the three surpluses and check that they add up.",
+    "frame": "“Value ___ − price ___ = customer surplus ___. Price ___ − cost ___ = business surplus ___. Value ___ − cost ___ = supply chain surplus ___. Check: ___ + ___ = ___.”"
+   },
+   {
+    "id": "C",
+    "slide": 18,
+    "title": "SCM in your own words",
+    "prompt": "Explain supply chain management in 2–3 sentences, as if to a new colleague. Use the words procurement, operations, logistics and value.",
+    "frame": "“Supply chain management means ___. It includes procurement, which ___, operations, which ___, and logistics, which ___. The goal is ___.”"
+   }
+  ]
+ },
+ "exit": {
+  "questions": [
+   {
+    "id": "e1",
+    "kind": "short",
+    "prompt": "One thing I learned today:"
+   },
+   {
+    "id": "e2",
+    "kind": "short",
+    "prompt": "One thing that is still not clear:"
+   },
+   {
+    "id": "e3",
+    "kind": "choice",
+    "prompt": "How confident are you with today's topic?",
+    "options": [
+     "1 – Not yet",
+     "2",
+     "3",
+     "4",
+     "5 – Very confident"
+    ]
+   }
+  ]
+ }
+}

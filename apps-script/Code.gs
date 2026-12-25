@@ -11,7 +11,7 @@
  *   3. Deploy > New deployment > Web app (Execute as: Me, Who has access: Anyone).
  */
 
-var VERSION = '1.5.0';
+var VERSION = '1.5.1';
 
 // ---------------------------------------------------------------- tabs ----
 
@@ -51,6 +51,21 @@ var LEVEL6_SESSIONS = [
   [10, 'Risk and resilience',                          'Return',  'Teaching'],
   [11, 'Leading a sustainable, digital supply chain',  'Return',  'Teaching'],
   [12, 'Final exam',                                   'Return',  'Exam']
+];
+
+var LEVEL4_SESSIONS = [
+  [1,  'What is supply chain management?',            'Plan',    'Teaching'],
+  [2,  'Supply chain strategy',                       'Plan',    'Teaching'],
+  [3,  'Planning and forecasting demand',             'Plan',    'Teaching'],
+  [4,  'Procurement: buying what the business needs', 'Source',  'Teaching'],
+  [5,  'Inventory: holding the right stock',          'Make',    'Teaching'],
+  [6,  'Midterm exam',                                'Make',    'Exam'],
+  [7,  'Making products and services',                'Make',    'Teaching'],
+  [8,  'Delivering to the customer',                  'Deliver', 'Teaching'],
+  [9,  'Facilities and information',                  'Deliver', 'Teaching'],
+  [10, 'Returns and pricing',                         'Return',  'Teaching'],
+  [11, 'Projects and people',                         'Return',  'Teaching'],
+  [12, 'Final exam',                                  'Return',  'Exam']
 ];
 
 var MAX_CELL = 45000;          // Google Sheets limit is 50,000 characters per cell
@@ -115,9 +130,20 @@ function setup() {
     });
   }
 
+  // Level 4 sessions (added in 1.5.1; only when the Sheet has none yet)
+  var hasL4 = rows_('Sessions').some(function (r) { return String(r.Level) === '4'; });
+  if (!hasL4) {
+    LEVEL4_SESSIONS.forEach(function (s) {
+      appendObj_('Sessions', { Level: 4, Session: s[0], Title: s[1], Stage: s[2], Type: s[3], Status: 'Closed' });
+    });
+  }
+
   // One test learner so you can try the site yourself
   if (rows_('Students').length === 0) {
     appendObj_('Students', { Code: 'L6-TEST', Name: 'Test Learner', Level: 6, Batch: 'Test', Active: 'Yes', Created: new Date() });
+  }
+  if (!rows_('Students').some(function (r) { return String(r.Code) === 'L4-TEST'; })) {
+    appendObj_('Students', { Code: 'L4-TEST', Name: 'Test Learner L4', Level: 4, Batch: 'L4 Batch 1', Active: 'Yes', Created: new Date() });
   }
 
   addDropdowns_();

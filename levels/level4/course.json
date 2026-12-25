@@ -1,0 +1,220 @@
+{
+  "level": "4",
+  "name": "Level 4",
+  "course": "Logistics & Supply Chain Management",
+  "tagline": "Supply chain foundations: who is in a supply chain, what they do, and how it creates value.",
+  "stages": {
+    "Plan": {
+      "label": "Plan",
+      "color": "#00B4B4",
+      "tint": "#E6F8F8",
+      "blurb": "Understand supply chains, choose a strategy and plan for demand."
+    },
+    "Source": {
+      "label": "Source",
+      "color": "#FF5A36",
+      "tint": "#FFEEEA",
+      "blurb": "Buy the materials and services the business needs."
+    },
+    "Make": {
+      "label": "Make",
+      "color": "#8338EC",
+      "tint": "#F2EBFD",
+      "blurb": "Hold the right stock and turn materials into products."
+    },
+    "Deliver": {
+      "label": "Deliver",
+      "color": "#1F7BFF",
+      "tint": "#E9F2FF",
+      "blurb": "Move and store products, and connect the chain with information."
+    },
+    "Return": {
+      "label": "Return & improve",
+      "color": "#00B86B",
+      "tint": "#E6F8F0",
+      "blurb": "Handle returns, set prices, run projects and lead people."
+    }
+  },
+  "sessions": [
+    {
+      "n": 1,
+      "stage": "Plan",
+      "type": "Teaching",
+      "title": "What is supply chain management?",
+      "short": "Introduction",
+      "summary": "Who is in a supply chain, the three core functions, how value is created and measured, the three flows, and the map of the whole course.",
+      "file": "s01.json"
+    },
+    {
+      "n": 2,
+      "stage": "Plan",
+      "type": "Teaching",
+      "title": "Supply chain strategy",
+      "short": "Strategy",
+      "summary": "How a business chooses the kind of supply chain it needs: cost or speed, lean or agile, and how strategy guides every decision."
+    },
+    {
+      "n": 3,
+      "stage": "Plan",
+      "type": "Teaching",
+      "title": "Planning and forecasting demand",
+      "short": "Planning",
+      "summary": "How to forecast demand, plan production and distribution, and keep supply and demand in balance."
+    },
+    {
+      "n": 4,
+      "stage": "Source",
+      "type": "Teaching",
+      "title": "Procurement: buying what the business needs",
+      "short": "Procurement",
+      "summary": "How to choose suppliers, buy at the right cost and quality, and build good supplier relationships."
+    },
+    {
+      "n": 5,
+      "stage": "Make",
+      "type": "Teaching",
+      "title": "Inventory: holding the right stock",
+      "short": "Inventory",
+      "summary": "Why we hold stock, what it costs, and simple tools to decide how much to order and when."
+    },
+    {
+      "n": 6,
+      "stage": "Make",
+      "type": "Exam",
+      "title": "Midterm exam",
+      "short": "Midterm",
+      "summary": "Covers Sessions 1 to 5."
+    },
+    {
+      "n": 7,
+      "stage": "Make",
+      "type": "Teaching",
+      "title": "Making products and services",
+      "short": "Making",
+      "summary": "How raw materials become finished products: production planning, capacity and quality."
+    },
+    {
+      "n": 8,
+      "stage": "Deliver",
+      "type": "Teaching",
+      "title": "Delivering to the customer",
+      "short": "Delivering",
+      "summary": "Transport modes, warehousing and order fulfilment: getting the product to the right place at the right time."
+    },
+    {
+      "n": 9,
+      "stage": "Deliver",
+      "type": "Teaching",
+      "title": "Facilities and information",
+      "short": "Facilities & data",
+      "summary": "Where to put factories and warehouses, and how information systems connect the whole chain."
+    },
+    {
+      "n": 10,
+      "stage": "Return",
+      "type": "Teaching",
+      "title": "Returns and pricing",
+      "short": "Returns & pricing",
+      "summary": "How to manage products that come back, and how pricing affects demand and the supply chain."
+    },
+    {
+      "n": 11,
+      "stage": "Return",
+      "type": "Teaching",
+      "title": "Projects and people",
+      "short": "Projects & people",
+      "summary": "How projects improve the supply chain, and how the right people and skills make it work."
+    },
+    {
+      "n": 12,
+      "stage": "Return",
+      "type": "Exam",
+      "title": "Final exam",
+      "short": "Final",
+      "summary": "Covers the whole course."
+    }
+  ],
+  "schedules": {
+    "L4 Batch 1": [
+      {
+        "date": "2026-12-11",
+        "sessions": [
+          1
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "sessions": [],
+        "note": "No class"
+      },
+      {
+        "date": "2026-12-25",
+        "sessions": [
+          2
+        ]
+      },
+      {
+        "date": "2027-01-01",
+        "sessions": [
+          3
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "sessions": [
+          4
+        ]
+      },
+      {
+        "date": "2027-01-15",
+        "sessions": [
+          5
+        ]
+      },
+      {
+        "date": "2027-01-22",
+        "sessions": [
+          6
+        ],
+        "note": "Midterm"
+      },
+      {
+        "date": "2027-01-29",
+        "sessions": [
+          7
+        ]
+      },
+      {
+        "date": "2027-02-05",
+        "sessions": [
+          8
+        ]
+      },
+      {
+        "date": "2027-02-12",
+        "sessions": [
+          9
+        ]
+      },
+      {
+        "date": "2027-02-19",
+        "sessions": [
+          10
+        ]
+      },
+      {
+        "date": "2027-02-26",
+        "sessions": [
+          11
+        ]
+      },
+      {
+        "date": "2027-03-05",
+        "sessions": [
+          12
+        ],
+        "note": "Final exam"
+      }
+    ]
+  }
+}

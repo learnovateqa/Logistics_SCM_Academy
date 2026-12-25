@@ -91,10 +91,21 @@ test('setup creates the 13 tabs with headers', () => {
   assert.strictEqual(ss.sheets.Students.frozen, 1);
 });
 test('setup seeds 12 Level 6 sessions, all Closed, exams at S6 and S12', () => {
-  const rows = ss.sheets.Sessions.data.slice(1);
+  const rows = ss.sheets.Sessions.data.slice(1).filter(r => r[0] === 6);
   assert.strictEqual(rows.length, 12);
   assert(rows.every(r => r[0] === 6 && r[5] === 'Closed'));
   assert.deepStrictEqual(rows.filter(r => r[4] === 'Exam').map(r => r[1]), [6, 12]);
+});
+test('setup seeds 12 Level 4 sessions, all Closed, exams at S6 and S12', () => {
+  const rows = ss.sheets.Sessions.data.slice(1).filter(r => r[0] === 4);
+  assert.strictEqual(rows.length, 12);
+  assert(rows.every(r => r[5] === 'Closed'));
+  assert.deepStrictEqual(rows.filter(r => r[4] === 'Exam').map(r => r[1]), [6, 12]);
+  assert.strictEqual(ss.sheets.Sessions.data.length, 25);
+});
+test('setup adds a Level 4 test learner in L4 Batch 1', () => {
+  const r = ss.sheets.Students.data.slice(1).find(r => r[0] === 'L4-TEST');
+  assert(r && r[2] === 4 && r[3] === 'L4 Batch 1');
 });
 test('setup seeds Levels 4 and 5 as Coming soon, 6 as Live', () => {
   assert.deepStrictEqual(ss.sheets.Levels.data.slice(1).map(r => [r[0], r[2]]), [[4, 'Coming soon'], [5, 'Coming soon'], [6, 'Live']]);
@@ -102,9 +113,9 @@ test('setup seeds Levels 4 and 5 as Coming soon, 6 as Live', () => {
 test('setup makes a random teacher code', () => assert(/^MARIA-[A-Z0-9]{6}$/.test(settingsVal('TEACHER_CODE'))));
 test('running setup again does not duplicate anything', () => {
   ctx.setup();
-  assert.strictEqual(ss.sheets.Sessions.data.length, 13);
+  assert.strictEqual(ss.sheets.Sessions.data.length, 25);
   assert.strictEqual(ss.sheets.Settings.data.length, 15);
-  assert.strictEqual(ss.sheets.Students.data.length, 2);
+  assert.strictEqual(ss.sheets.Students.data.length, 3);
 });
 
 const T = settingsVal('TEACHER_CODE');
@@ -219,7 +230,8 @@ test('a Level 4 learner cannot sign in while Level 4 is Coming soon', () => {
   assert(/not open yet/.test(post({ action: 'login', code }).error));
   assert(post({ action: 'tSetLevel', teacherCode: T, level: 4, status: 'Live' }).ok);
   const r = post({ action: 'login', code });
-  assert(r.ok, r.error); assert.strictEqual(r.student.level, '4'); assert.strictEqual(r.sessions.length, 0);
+  assert(r.ok, r.error); assert.strictEqual(r.student.level, '4');
+  assert.strictEqual(r.sessions.length, 12); assert(r.sessions.every(x => x.status === 'Closed' && !x.canva));
 });
 test('Level 6 lists do not include Level 4 learners', () => {
   const rows = post({ action: 'tList', teacherCode: T, level: 6, tab: 'Students' }).rows;
