@@ -1,0 +1,1086 @@
+{
+ "n": 4,
+ "goals": [
+  "Explain five ways procurement adds value, and how strategic sourcing differs from simple buying.",
+  "Name the five types of supplier risk, and calculate the total cost of ownership (TCO) step by step.",
+  "Put the five steps of strategic sourcing in order, and tell an RFP from an RFQ.",
+  "Place purchases in the Kraljic matrix and choose the right approach for each.",
+  "Evaluate suppliers with key criteria and audits, and plan a negotiation.",
+  "Calculate contract prices and supplier KPIs, and build a supplier scorecard."
+ ],
+ "handout": {
+  "intro": "Procurement is how we buy what the business needs from suppliers. This session covers why it matters, the true cost of a purchase (TCO), the five sourcing steps, the Kraljic matrix, choosing suppliers, negotiating, contracts and measuring suppliers, with step-by-step maths.",
+  "sections": [
+   {
+    "h": "1. What procurement does",
+    "blocks": [
+     {
+      "p": "**Procurement** (also called **purchasing** or **sourcing**) is everything we do to get goods and services from outside **suppliers** (also called **vendors**): finding needs, choosing suppliers, agreeing contracts, receiving goods and checking performance. Suppliers are **upstream** in the supply chain."
+     },
+     {
+      "p": "Good procurement is **not** about the lowest price. It is about the **best value**: price **and** quality, reliability and service."
+     },
+     {
+      "table": {
+       "head": [
+        "Procurement helps…",
+        "How",
+        "Doha example"
+       ],
+       "rows": [
+        [
+         "**Cost**",
+         "Good prices for the right quality lower our costs",
+         "A café chain agrees a better price for milk"
+        ],
+        [
+         "**Quality**",
+         "Good materials make good products",
+         "Fresh dates from a certified farm"
+        ],
+        [
+         "**Stability**",
+         "Several reliable suppliers mean a backup if one fails",
+         "Two suppliers for cups"
+        ],
+        [
+         "**Innovation**",
+         "Suppliers share new ideas and technology",
+         "A supplier offers a lighter, cheaper bottle"
+        ],
+        [
+         "**Ethics and sustainability**",
+         "Fair labour and less harm to the environment",
+         "Choosing recyclable packaging"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "Strategic sourcing",
+       "text": "Simple buying looks for **savings today**. **Strategic sourcing** looks at the **long-term value** of every purchase. Its four principles: **strong supplier relationships**, **risk management**, **continuous improvement** and **total cost of ownership**."
+      }
+     }
+    ]
+   },
+   {
+    "h": "2. Five types of supplier risk",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "Risk",
+        "Meaning",
+        "Example"
+       ],
+       "rows": [
+        [
+         "**Financial**",
+         "The supplier has money problems and cannot deliver",
+         "A packaging supplier cannot pay its staff"
+        ],
+        [
+         "**Quality**",
+         "Goods do not meet our standards",
+         "Bottles arrive with cracks"
+        ],
+        [
+         "**Operational**",
+         "The supplier’s own processes cause delays",
+         "Their machine breaks down often"
+        ],
+        [
+         "**Compliance**",
+         "The supplier breaks laws or rules",
+         "Food without the right safety certificate"
+        ],
+        [
+         "**Reputational**",
+         "The supplier’s behaviour harms our name",
+         "News that the supplier treats workers badly"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "**Memory aid: F Q O C R**, “**F**resh **Q**uality **O**ften **C**omes **R**eliably”."
+     }
+    ]
+   },
+   {
+    "h": "3. Total cost of ownership (TCO), step by step",
+    "blocks": [
+     {
+      "p": "The **purchase price** is only the beginning. **TCO** adds **every cost** of buying, using and getting rid of something over its whole life."
+     },
+     {
+      "callout": {
+       "title": "Formula",
+       "text": "**TCO = price + delivery + installation + (maintenance per year × years) + (energy per year × years) + training + disposal**"
+      }
+     },
+     {
+      "p": "A café chain buys a coffee machine for **5 years**."
+     },
+     {
+      "table": {
+       "head": [
+        "Cost",
+        "Working",
+        "QAR"
+       ],
+       "rows": [
+        [
+         "Price",
+         "",
+         "20,000"
+        ],
+        [
+         "Delivery",
+         "",
+         "1,000"
+        ],
+        [
+         "Installation",
+         "",
+         "1,500"
+        ],
+        [
+         "Maintenance",
+         "1,000 a year × 5 years",
+         "5,000"
+        ],
+        [
+         "Energy",
+         "2,000 a year × 5 years",
+         "10,000"
+        ],
+        [
+         "Training",
+         "",
+         "500"
+        ],
+        [
+         "Disposal",
+         "",
+         "500"
+        ],
+        [
+         "**TCO**",
+         "add them all",
+         "**38,500**"
+        ]
+       ]
+      }
+     },
+     {
+      "steps": [
+       "**Multiply the yearly costs by the years:** 1,000 × 5 = 5,000 and 2,000 × 5 = 10,000",
+       "**Add everything:** 20,000 + 1,000 + 1,500 + 5,000 + 10,000 + 500 + 500 = **38,500**",
+       "**Compare with the price:** 38,500 − 20,000 = **18,500** more than the price"
+      ]
+     },
+     {
+      "callout": {
+       "title": "Why it matters",
+       "text": "A cheaper machine with high energy and repair costs can cost **more** in the end. Always compare suppliers on **TCO**, not on price alone."
+      }
+     },
+     {
+      "p": "**Common mistake:** forgetting to multiply the yearly costs by the number of years."
+     }
+    ]
+   },
+   {
+    "h": "4. The five steps of strategic sourcing",
+    "blocks": [
+     {
+      "steps": [
+       "**Assess sourcing requirements:** make an exact list of the goods, services, materials and equipment we need (from resource planning in Session 3).",
+       "**Identify and evaluate suppliers:** find possible suppliers and compare them with our selection criteria. Send an **RFP** or **RFQ**.",
+       "**Negotiate and develop the contract:** agree price, delivery, payment and how problems will be solved.",
+       "**Implement and administer:** arrange deliveries, pay invoices, communicate and keep records.",
+       "**Review performance:** measure the supplier with KPIs, give feedback and agree improvements."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        "",
+        "RFP: request for proposal",
+        "RFQ: request for quotation"
+       ],
+       "rows": [
+        [
+         "**Asks for**",
+         "A full proposal: how the supplier will meet our needs",
+         "Detailed **prices**"
+        ],
+        [
+         "**Use when**",
+         "The need is complex, or we want ideas",
+         "We know exactly what we want"
+        ],
+        [
+         "**Example**",
+         "A new cold-chain delivery service for our shops",
+         "Price for 10,000 paper cups, size 8 oz"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "Before choosing suppliers, do **market analysis**: who supplies this item, how prices are changing and what new technology is coming."
+     }
+    ]
+   },
+   {
+    "h": "5. The Kraljic matrix: four kinds of purchase",
+    "blocks": [
+     {
+      "p": "The **Kraljic matrix** sorts purchases by two questions: **How important is it to our profit?** and **How risky or difficult is the supply market?**"
+     },
+     {
+      "table": {
+       "head": [
+        "",
+        "Low supply risk",
+        "High supply risk"
+       ],
+       "rows": [
+        [
+         "**High importance**",
+         "**Leverage items**: use our buying power; negotiate often. (e.g. milk for a café chain)",
+         "**Strategic items**: build strong, long-term partnerships; plan ahead. (e.g. aircraft engines for an airline)"
+        ],
+        [
+         "**Low importance**",
+         "**Non-critical items**: make buying quick and simple. (e.g. office stationery)",
+         "**Bottleneck items**: protect supply; work with the supplier long term. (e.g. a special spare part only one maker supplies)"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "Remember",
+       "text": "**Non-critical** → save time. **Leverage** → save money. **Bottleneck** → secure supply. **Strategic** → partner for the long term."
+      }
+     }
+    ]
+   },
+   {
+    "h": "6. Choosing suppliers: ten criteria and three audits",
+    "blocks": [
+     {
+      "p": "Supplier evaluation is like a checklist. The supplier that ticks the most boxes wins."
+     },
+     {
+      "table": {
+       "head": [
+        "Criterion",
+        "We ask…"
+       ],
+       "rows": [
+        [
+         "**Price**",
+         "Is it a fair price for the quality?"
+        ],
+        [
+         "**Quality**",
+         "Do they meet our standards? Certificates?"
+        ],
+        [
+         "**Reliability**",
+         "Do they deliver on time, every time?"
+        ],
+        [
+         "**Financial stability**",
+         "Are they financially healthy?"
+        ],
+        [
+         "**Communication**",
+         "Do they reply quickly and clearly?"
+        ],
+        [
+         "**Location**",
+         "Are they close enough for fast, cheap delivery?"
+        ],
+        [
+         "**Reputation**",
+         "What do other customers say?"
+        ],
+        [
+         "**Flexibility**",
+         "Can they change quantities or dates?"
+        ],
+        [
+         "**Ethical practices**",
+         "Do they treat workers well and protect the environment?"
+        ],
+        [
+         "**Technology**",
+         "Do they use modern systems for ordering and tracking?"
+        ]
+       ]
+      }
+     },
+     {
+      "table": {
+       "head": [
+        "Audit type",
+        "How it works"
+       ],
+       "rows": [
+        [
+         "**Self-assessment**",
+         "The supplier fills in our questionnaire. A good start, but check it later."
+        ],
+        [
+         "**On-site audit**",
+         "We visit the supplier’s factory or warehouse and see it with our own eyes."
+        ],
+        [
+         "**Third-party audit**",
+         "Independent experts check the supplier and give an unbiased view."
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "h": "7. Negotiation: five good practices",
+    "blocks": [
+     {
+      "steps": [
+       "**Know your objectives:** e.g. 10% lower unit price, weekly deliveries, 30 days to pay.",
+       "**Research the supplier:** their strengths, needs and pressures.",
+       "**Aim for win-win:** both sides should gain, so the relationship lasts.",
+       "**Use facts:** market prices, quality data and delivery records, not feelings.",
+       "**Be flexible and creative:** if the price cannot fall, ask for faster delivery, longer payment terms or better service."
+      ]
+     },
+     {
+      "callout": {
+       "title": "In simple words",
+       "text": "We negotiate for the **best overall value**, not only the lowest price, and we want to work with this supplier again."
+      }
+     }
+    ]
+   },
+   {
+    "h": "8. Contracts and three ways to price them",
+    "blocks": [
+     {
+      "p": "A **procurement contract** names the buyer and supplier and says **what** will be delivered (and its quality), **when and where**, the **start and end dates**, how goods will be **inspected**, how **disputes** will be solved and, most importantly, **how much and when** we pay."
+     },
+     {
+      "table": {
+       "head": [
+        "Type",
+        "How the supplier is paid",
+        "Example, step by step"
+       ],
+       "rows": [
+        [
+         "**Firm-fixed-price**",
+         "A fixed price agreed at the start (may include an inflation adjustment)",
+         "QAR 20 a unit + 5% inflation: 20 × 1.05 = **QAR 21**. For 2,000 units: 21 × 2,000 = **QAR 42,000**"
+        ],
+        [
+         "**Cost-plus**",
+         "All the supplier’s costs **plus** a fee (a % or a fixed amount)",
+         "Costs QAR 40,000 + 10% fee: 40,000 × 10 ÷ 100 = 4,000 → **QAR 44,000**"
+        ],
+        [
+         "**Time and materials (T&M)**",
+         "Per **hour** of work + per **item** of material",
+         "80 hours × QAR 150 = 12,000; 500 parts × QAR 30 = 15,000 → **QAR 27,000**"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "**Which to choose?** Fixed price when the job is clear (the buyer knows the cost). Cost-plus when costs are hard to know in advance. T&M for repairs or projects where the hours are not known."
+     }
+    ]
+   },
+   {
+    "h": "9. Contract administration",
+    "blocks": [
+     {
+      "p": "After signing, we make the contract work every day:"
+     },
+     {
+      "list": [
+       "**Arrange delivery:** schedule, confirm shipments, track arrivals.",
+       "**Manage payments:** check invoices and pay on time, as agreed.",
+       "**Communicate:** regular meetings, updates and quality feedback.",
+       "**Handle issues:** late shipments, invoice disputes, faulty goods.",
+       "**Keep records:** purchase orders, delivery receipts, invoices and emails."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "10. Supplier KPIs, step by step",
+    "blocks": [
+     {
+      "p": "A **KPI** (key performance indicator) is a number that shows how well a supplier performs."
+     },
+     {
+      "table": {
+       "head": [
+        "KPI",
+        "Formula",
+        "Example"
+       ],
+       "rows": [
+        [
+         "**On-time delivery %**",
+         "on-time deliveries ÷ total deliveries × 100",
+         "190 ÷ 200 × 100 = **95%**"
+        ],
+        [
+         "**Defect return rate %**",
+         "units returned as defective ÷ units received × 100",
+         "15 ÷ 1,000 × 100 = **1.5%**"
+        ],
+        [
+         "**Supplier lead time**",
+         "delivery date − order date",
+         "ordered 3 March, delivered 17 March: 17 − 3 = **14 days**"
+        ],
+        [
+         "**Compliance rate %**",
+         "orders meeting the contract terms ÷ total orders × 100",
+         "49 ÷ 50 × 100 = **98%**"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "Double-check",
+       "text": "On-time and compliance rates should be **high** (close to 100%). Defect rates and lead times should be **low**. A percentage can never be more than 100%."
+      }
+     }
+    ]
+   },
+   {
+    "h": "11. The supplier scorecard",
+    "blocks": [
+     {
+      "p": "A **scorecard** gives each supplier a score from **1 (poor) to 5 (excellent)** for each criterion. The overall score is the **average**."
+     },
+     {
+      "table": {
+       "head": [
+        "Criterion",
+        "Supplier A",
+        "Supplier B"
+       ],
+       "rows": [
+        [
+         "Delivery on time",
+         "4",
+         "3"
+        ],
+        [
+         "Quality",
+         "5",
+         "4"
+        ],
+        [
+         "Price",
+         "3",
+         "5"
+        ],
+        [
+         "Service",
+         "4",
+         "3"
+        ],
+        [
+         "Compliance",
+         "4",
+         "3"
+        ],
+        [
+         "**Total**",
+         "**20**",
+         "**18**"
+        ],
+        [
+         "**Average (÷ 5)**",
+         "**4.0**",
+         "**3.6**"
+        ]
+       ]
+      }
+     },
+     {
+      "steps": [
+       "**Add the scores:** A: 4 + 5 + 3 + 4 + 4 = 20 · B: 3 + 4 + 5 + 3 + 3 = 18",
+       "**Divide by the number of criteria (5):** A: 20 ÷ 5 = **4.0** · B: 18 ÷ 5 = **3.6**",
+       "**Compare with the policy:** our minimum is **4.0**, so A is **approved** and B needs an **improvement plan**"
+      ]
+     },
+     {
+      "callout": {
+       "title": "In simple words",
+       "text": "Supplier B is the **cheapest** (price 5) but is **not** the best overall. Scorecards help us choose on **value**, and give suppliers clear feedback in review meetings."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "terms": [
+  {
+   "term": "Procurement",
+   "meaning": "Getting goods and services from outside suppliers; also called purchasing or sourcing.",
+   "example": "Buying cups for a café chain."
+  },
+  {
+   "term": "Supplier (vendor)",
+   "meaning": "A company that sells goods or services to us; upstream in the chain.",
+   "example": "A milk farm."
+  },
+  {
+   "term": "Best value",
+   "meaning": "The best mix of price, quality, reliability and service, not just the lowest price.",
+   "example": "Paying a little more for reliable delivery."
+  },
+  {
+   "term": "Strategic sourcing",
+   "meaning": "Buying with long-term value in mind: relationships, risk, improvement and TCO.",
+   "example": "A 3-year partnership with a packaging supplier."
+  },
+  {
+   "term": "Supplier risk",
+   "meaning": "Something about a supplier that could harm us: financial, quality, operational, compliance or reputational.",
+   "example": "A supplier with money problems."
+  },
+  {
+   "term": "Total cost of ownership (TCO)",
+   "meaning": "Every cost of buying, using and disposing of something over its life.",
+   "example": "QAR 38,500 for a QAR 20,000 machine."
+  },
+  {
+   "term": "RFP",
+   "meaning": "Request for proposal: asks suppliers how they would meet our needs.",
+   "example": "A new delivery service."
+  },
+  {
+   "term": "RFQ",
+   "meaning": "Request for quotation: asks suppliers for detailed prices.",
+   "example": "Price for 10,000 cups."
+  },
+  {
+   "term": "Market analysis",
+   "meaning": "Studying suppliers, prices and new technology before buying.",
+   "example": "Comparing cup prices over a year."
+  },
+  {
+   "term": "Kraljic matrix",
+   "meaning": "A grid that sorts purchases by importance to profit and supply risk.",
+   "example": "Four boxes."
+  },
+  {
+   "term": "Non-critical item",
+   "meaning": "Low importance, low supply risk: buy quickly and simply.",
+   "example": "Stationery."
+  },
+  {
+   "term": "Leverage item",
+   "meaning": "High importance, low supply risk: use buying power.",
+   "example": "Milk for a café chain."
+  },
+  {
+   "term": "Bottleneck item",
+   "meaning": "Low importance, high supply risk: protect supply.",
+   "example": "A rare spare part."
+  },
+  {
+   "term": "Strategic item",
+   "meaning": "High importance, high supply risk: build long-term partnerships.",
+   "example": "Aircraft engines."
+  },
+  {
+   "term": "Supplier audit",
+   "meaning": "A check of a supplier: self-assessment, on-site or third-party.",
+   "example": "Visiting a factory."
+  },
+  {
+   "term": "Negotiation",
+   "meaning": "Discussion to reach an agreement both sides accept.",
+   "example": "Asking for 30 days to pay."
+  },
+  {
+   "term": "Win-win",
+   "meaning": "An outcome where both buyer and supplier gain.",
+   "example": "A longer contract for a better price."
+  },
+  {
+   "term": "Firm-fixed-price contract",
+   "meaning": "A price fixed at the start, maybe with an inflation adjustment.",
+   "example": "QAR 21 a unit."
+  },
+  {
+   "term": "Cost-plus contract",
+   "meaning": "The supplier’s costs plus a fee.",
+   "example": "40,000 + 10% = 44,000"
+  },
+  {
+   "term": "Time and materials (T&M) contract",
+   "meaning": "Payment per hour of work plus per item of material.",
+   "example": "12,000 + 15,000 = 27,000"
+  },
+  {
+   "term": "KPI",
+   "meaning": "Key performance indicator: a number that shows performance.",
+   "example": "95% on time."
+  },
+  {
+   "term": "Supplier lead time",
+   "meaning": "Days from placing an order to receiving it.",
+   "example": "17 − 3 = 14 days"
+  },
+  {
+   "term": "Supplier scorecard",
+   "meaning": "A table scoring a supplier 1–5 on each criterion; the overall score is the average.",
+   "example": "20 ÷ 5 = 4.0"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Good procurement looks for…",
+   "options": [
+    "the lowest price only",
+    "the best value: price, quality, reliability and service",
+    "the biggest supplier",
+    "the nearest supplier only"
+   ],
+   "answer": 1,
+   "why": "Best value balances price with quality, reliability and service."
+  },
+  {
+   "q": "A supplier’s workers are treated badly and it is in the news. Which risk is this for us?",
+   "options": [
+    "Financial",
+    "Operational",
+    "Reputational",
+    "Quality"
+   ],
+   "answer": 2,
+   "why": "Bad behaviour by a supplier can damage the buyer’s reputation."
+  },
+  {
+   "q": "A machine costs QAR 10,000. Maintenance is QAR 500 a year for 4 years, and there are no other costs. What is the TCO?",
+   "options": [
+    "QAR 10,500",
+    "QAR 12,000",
+    "QAR 14,000",
+    "QAR 2,000"
+   ],
+   "answer": 1,
+   "why": "500 × 4 = 2,000; 10,000 + 2,000 = 12,000."
+  },
+  {
+   "q": "Which step comes **first** in strategic sourcing?",
+   "options": [
+    "Negotiate the contract",
+    "Assess sourcing requirements",
+    "Review performance",
+    "Pay invoices"
+   ],
+   "answer": 1,
+   "why": "First we make an exact list of what we need."
+  },
+  {
+   "q": "You know exactly what you want and only need prices. What do you send?",
+   "options": [
+    "RFP",
+    "RFQ",
+    "A scorecard",
+    "A contract"
+   ],
+   "answer": 1,
+   "why": "A request for quotation (RFQ) asks for detailed prices."
+  },
+  {
+   "q": "Office stationery is in which Kraljic box?",
+   "options": [
+    "Strategic",
+    "Bottleneck",
+    "Leverage",
+    "Non-critical"
+   ],
+   "answer": 3,
+   "why": "Low importance and many suppliers: non-critical."
+  },
+  {
+   "q": "A cheap part that only one company in the world makes is…",
+   "options": [
+    "a leverage item",
+    "a bottleneck item",
+    "a non-critical item",
+    "a strategic item"
+   ],
+   "answer": 1,
+   "why": "Low cost but high supply risk: bottleneck."
+  },
+  {
+   "q": "We visit the supplier’s factory to check it ourselves. This is…",
+   "options": [
+    "a self-assessment",
+    "an on-site audit",
+    "a third-party audit",
+    "an RFQ"
+   ],
+   "answer": 1,
+   "why": "An on-site audit is a visit to the supplier’s facility."
+  },
+  {
+   "q": "The supplier cannot lower its price. A creative negotiator might ask for…",
+   "options": [
+    "nothing",
+    "longer payment terms or faster delivery",
+    "a lower quality",
+    "to end the meeting"
+   ],
+   "answer": 1,
+   "why": "Flexibility: get value in other ways, such as payment terms or delivery."
+  },
+  {
+   "q": "Costs are QAR 50,000 and the fee is 10%. What does a cost-plus contract pay?",
+   "options": [
+    "QAR 50,010",
+    "QAR 55,000",
+    "QAR 5,000",
+    "QAR 60,000"
+   ],
+   "answer": 1,
+   "why": "50,000 × 10 ÷ 100 = 5,000; 50,000 + 5,000 = 55,000."
+  },
+  {
+   "q": "A supplier made 40 deliveries; 36 were on time. On-time delivery %?",
+   "options": [
+    "36%",
+    "90%",
+    "40%",
+    "10%"
+   ],
+   "answer": 1,
+   "why": "36 ÷ 40 × 100 = 90%."
+  },
+  {
+   "q": "Scores: 5, 4, 4, 3, 4. What is the scorecard average?",
+   "options": [
+    "20",
+    "4.0",
+    "5.0",
+    "3.0"
+   ],
+   "answer": 1,
+   "why": "5 + 4 + 4 + 3 + 4 = 20; 20 ÷ 5 = 4.0."
+  }
+ ],
+ "workbook": {
+  "intro": "Every task follows the Session 4 slides. Tap or type your answers, then press Check. Your first check is your score. Then write tasks A to C and submit.",
+  "tasks": [
+   {
+    "id": "T1",
+    "type": "pick",
+    "slide": 10,
+    "stage": "Source",
+    "title": "Which Kraljic box?",
+    "intro": "Place each purchase in the Kraljic matrix.",
+    "options": [
+     "Non-critical",
+     "Leverage",
+     "Bottleneck",
+     "Strategic"
+    ],
+    "items": [
+     {
+      "text": "Pens and paper for the office",
+      "answer": "Non-critical"
+     },
+     {
+      "text": "Aluminium cans for a drinks factory: very important, and many suppliers sell them",
+      "answer": "Leverage"
+     },
+     {
+      "text": "A cheap seal for a machine that only one company makes",
+      "answer": "Bottleneck"
+     },
+     {
+      "text": "Jet engines for an airline: very expensive, and only a few makers",
+      "answer": "Strategic"
+     },
+     {
+      "text": "Cleaning supplies for the warehouse",
+      "answer": "Non-critical"
+     },
+     {
+      "text": "Plastic film bought in large volumes from many suppliers",
+      "answer": "Leverage"
+     }
+    ]
+   },
+   {
+    "id": "T2",
+    "type": "calc",
+    "slide": "6–7",
+    "stage": "Source",
+    "title": "Total cost of ownership",
+    "intro": "A packing machine for **5 years**: price QAR 12,000 · delivery 600 · installation 900 · maintenance 400 a year · energy 1,000 a year · training 300 · disposal 200.",
+    "items": [
+     {
+      "text": "Maintenance over 5 years?",
+      "answer": 2000,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "400 × 5 = 2,000"
+     },
+     {
+      "text": "Energy over 5 years?",
+      "answer": 5000,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "1,000 × 5 = 5,000"
+     },
+     {
+      "text": "What is the TCO?",
+      "answer": 21000,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "12,000 + 600 + 900 + 2,000 + 5,000 + 300 + 200 = 21,000"
+     },
+     {
+      "text": "How much more than the purchase price is the TCO?",
+      "answer": 9000,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "21,000 − 12,000 = 9,000"
+     }
+    ]
+   },
+   {
+    "id": "T3",
+    "type": "order",
+    "slide": 8,
+    "stage": "Source",
+    "title": "Five steps of strategic sourcing",
+    "intro": "Tap the steps in the right order.",
+    "items": [
+     {
+      "text": "Assess sourcing requirements"
+     },
+     {
+      "text": "Identify and evaluate suppliers"
+     },
+     {
+      "text": "Negotiate and develop the contract"
+     },
+     {
+      "text": "Implement and administer the contract"
+     },
+     {
+      "text": "Review supplier performance"
+     }
+    ]
+   },
+   {
+    "id": "T4",
+    "type": "match",
+    "slide": "9, 12",
+    "stage": "Source",
+    "title": "RFP, RFQ and audits",
+    "intro": "Match each word to its meaning.",
+    "items": [
+     {
+      "text": "RFP",
+      "answer": "Asks suppliers to propose how they will meet our needs"
+     },
+     {
+      "text": "RFQ",
+      "answer": "Asks suppliers for detailed prices"
+     },
+     {
+      "text": "Self-assessment",
+      "answer": "The supplier fills in our questionnaire"
+     },
+     {
+      "text": "On-site audit",
+      "answer": "We visit the supplier’s facility ourselves"
+     },
+     {
+      "text": "Third-party audit",
+      "answer": "Independent experts check the supplier"
+     }
+    ]
+   },
+   {
+    "id": "T5",
+    "type": "calc",
+    "slide": "15–16",
+    "stage": "Source",
+    "title": "Contract prices",
+    "intro": "Type the answer in QAR.",
+    "items": [
+     {
+      "text": "Firm-fixed-price: base price QAR 30 a unit, inflation adjustment 4%. New unit price?",
+      "answer": 31.2,
+      "tol": 0.01,
+      "unit": "QAR",
+      "why": "30 × 1.04 = 31.20"
+     },
+     {
+      "text": "Same contract: total for 1,000 units at the new price?",
+      "answer": 31200,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "31.20 × 1,000 = 31,200"
+     },
+     {
+      "text": "Cost-plus: supplier costs QAR 60,000 plus a 12% fee. Total paid?",
+      "answer": 67200,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "60,000 × 12 ÷ 100 = 7,200; 60,000 + 7,200 = 67,200"
+     },
+     {
+      "text": "T&M: 40 hours at QAR 200 an hour, plus 300 parts at QAR 25 each. Total?",
+      "answer": 15500,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "40 × 200 = 8,000; 300 × 25 = 7,500; 8,000 + 7,500 = 15,500"
+     }
+    ]
+   },
+   {
+    "id": "T6",
+    "type": "calc",
+    "slide": 18,
+    "stage": "Source",
+    "title": "Supplier KPIs",
+    "intro": "Calculate each KPI. Type % answers as a number (e.g. 95).",
+    "items": [
+     {
+      "text": "80 deliveries, 72 on time. On-time delivery %?",
+      "answer": 90,
+      "tol": 0.05,
+      "unit": "%",
+      "why": "72 ÷ 80 × 100 = 90%"
+     },
+     {
+      "text": "400 units received, 6 returned as defective. Defect return rate %?",
+      "answer": 1.5,
+      "tol": 0.05,
+      "unit": "%",
+      "why": "6 ÷ 400 × 100 = 1.5%"
+     },
+     {
+      "text": "Ordered on 5 May, delivered on 26 May. Lead time in days?",
+      "answer": 21,
+      "tol": 0.05,
+      "unit": "days",
+      "why": "26 − 5 = 21 days"
+     },
+     {
+      "text": "120 orders, 114 met the contract terms. Compliance rate %?",
+      "answer": 95,
+      "tol": 0.05,
+      "unit": "%",
+      "why": "114 ÷ 120 × 100 = 95%"
+     }
+    ]
+   },
+   {
+    "id": "T7",
+    "type": "calc",
+    "slide": 19,
+    "stage": "Source",
+    "title": "Supplier scorecard",
+    "intro": "Scores out of 5 for delivery, quality, price, service and compliance. Policy: approve suppliers with an average of **4.0 or more**.",
+    "items": [
+     {
+      "text": "Supplier X scores 5, 4, 3, 4, 5. What is the total?",
+      "answer": 21,
+      "tol": 0.05,
+      "unit": "points",
+      "why": "5 + 4 + 3 + 4 + 5 = 21"
+     },
+     {
+      "text": "What is Supplier X’s average?",
+      "answer": 4.2,
+      "tol": 0.01,
+      "unit": "out of 5",
+      "why": "21 ÷ 5 = 4.2 → approved"
+     },
+     {
+      "text": "Supplier Y scores 3, 3, 4, 4, 3. What is the average?",
+      "answer": 3.4,
+      "tol": 0.01,
+      "unit": "out of 5",
+      "why": "3 + 3 + 4 + 4 + 3 = 17; 17 ÷ 5 = 3.4 → not approved"
+     }
+    ]
+   }
+  ],
+  "written": [
+   {
+    "id": "A",
+    "slide": 10,
+    "title": "Kraljic matrix for your workplace",
+    "prompt": "Name one purchase from your workplace (or a business you know) for each box: non-critical, leverage, bottleneck and strategic. For one of them, say how you would manage it.",
+    "frame": "“Non-critical: ___. Leverage: ___. Bottleneck: ___. Strategic: ___. For ___ I would ___ because ___.”"
+   },
+   {
+    "id": "B",
+    "slide": 13,
+    "title": "Plan a negotiation",
+    "prompt": "You buy 20,000 paper cups a month for a Doha café chain. Write three objectives for your next negotiation, one fact you will use, and one creative option if the supplier will not lower the price.",
+    "frame": "“Objectives: 1) ___ 2) ___ 3) ___. Fact: ___. If the price cannot fall, I will ask for ___.”"
+   },
+   {
+    "id": "C",
+    "slide": 19,
+    "title": "Score a real supplier",
+    "prompt": "Score one supplier you know from 1 to 5 on delivery, quality, price, service and compliance. Calculate the average and decide: approve, or improvement plan? Give a reason.",
+    "frame": "“Scores: ___, ___, ___, ___, ___. Total ___ ÷ 5 = ___. Decision: ___ because ___.”"
+   }
+  ]
+ },
+ "exit": {
+  "questions": [
+   {
+    "id": "e1",
+    "kind": "short",
+    "prompt": "One thing I learned today:"
+   },
+   {
+    "id": "e2",
+    "kind": "short",
+    "prompt": "One thing that is still not clear:"
+   },
+   {
+    "id": "e3",
+    "kind": "choice",
+    "prompt": "How confident are you with today's topic?",
+    "options": [
+     "1 – Not yet",
+     "2",
+     "3",
+     "4",
+     "5 – Very confident"
+    ]
+   }
+  ]
+ }
+}
