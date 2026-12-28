@@ -1,0 +1,978 @@
+{
+ "n": 2,
+ "goals": [
+  "Explain why a supply chain strategy starts with customers, competitors and our own products.",
+  "Choose between a lean, agile and sustainable supply chain strategy for a business, and explain why.",
+  "Tell the difference between uncertainty, threat, disruption and risk, and explain supply chain resilience.",
+  "Score a risk (likelihood × impact) and follow the seven steps of risk management.",
+  "Explain the bullwhip effect, calculate how orders grow along the chain, and say how synchronising the chain reduces it.",
+  "Compare vertical integration (backward and forward) with using partners, and explain insourcing, outsourcing, offshoring and nearshoring."
+ ],
+ "handout": {
+  "intro": "Strategy is the long-term plan for how the supply chain helps the business win. This session shows how to choose a strategy, how to prepare for problems, why orders grow along the chain, and when to own a stage or use partners.",
+  "sections": [
+   {
+    "h": "1. What is a supply chain strategy?",
+    "blocks": [
+     {
+      "p": "A **supply chain strategy** is the long-term plan for **how** the supply chain will help the business win customers. It guides every decision below it: what we buy, how we make, where we store and how we deliver."
+     },
+     {
+      "callout": {
+       "title": "Remember from Session 1",
+       "text": "Strategy is the first layer of the big map. **Strategy = where are we going?** Planning (Session 3) = how many, when and where?"
+      }
+     },
+     {
+      "p": "Before choosing a strategy, a business studies three things."
+     },
+     {
+      "table": {
+       "head": [
+        "Study…",
+        "Key questions",
+        "Example: a Doha juice brand"
+       ],
+       "rows": [
+        [
+         "**Customers**",
+         "What do they value most: **quality, price, delivery time or service**?",
+         "Cafés want fresh juice delivered every morning."
+        ],
+        [
+         "**Competitors**",
+         "Who are they? What are their prices, quality and delivery times? What are their strengths and weaknesses? What new ideas do they launch?",
+         "A rival delivers twice a day but costs more."
+        ],
+        [
+         "**Our own products**",
+         "How **complex** are they to make? How long is the **product lifecycle**? How big is the **profit margin**? Can we **scale** production up and down easily?",
+         "Fresh juice lasts 5 days, margins are small, demand rises in summer."
+        ]
+       ]
+      }
+     },
+     {
+      "p": "Tools to learn what customers value: **surveys, customer feedback and market research**."
+     }
+    ]
+   },
+   {
+    "h": "2. Three strategies: lean, agile and sustainable",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "",
+        "Lean",
+        "Agile",
+        "Sustainable (green)"
+       ],
+       "rows": [
+        [
+         "**Main idea**",
+         "Cut waste and cost. Just enough, just in time.",
+         "Be fast and flexible. React quickly to change.",
+         "Protect the planet and people while making a profit."
+        ],
+        [
+         "**Best when…**",
+         "Demand is **stable and predictable**; profit margins are **small**; quality and efficiency matter.",
+         "Customer tastes **change often**; products have **short lifecycles**; the market is very competitive.",
+         "Customers care about the environment; laws are getting **stricter**; the industry uses a lot of energy."
+        ],
+        [
+         "**Typical actions**",
+         "Low stock, no over-production, shorter transport, use resources only when needed.",
+         "Flexible suppliers and factories, small batches, fast switching to new products.",
+         "Less energy and waste, responsible sourcing, recycling and reusable packaging."
+        ],
+        [
+         "**Example**",
+         "Bottled water, rice, cleaning products",
+         "Fashion, mobile phones, seasonal gifts",
+         "Any business with eco-minded customers, e.g. reusable packaging for groceries"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "How to choose: two questions",
+       "text": "1. **Is demand predictable?** Yes → lean fits. No, it changes fast → agile fits. 2. **Do customers or laws demand green practices?** Yes → add sustainable practices. A business can mix strategies: for example **lean + sustainable**."
+      }
+     },
+     {
+      "p": "**Common mistake:** thinking lean means slow or low quality. Lean removes waste, and less waste often means **fewer errors and better quality**."
+     }
+    ]
+   },
+   {
+    "h": "3. Resilience: four words to know",
+    "blocks": [
+     {
+      "p": "**Supply chain resilience** is the ability to **prepare for, respond to and recover from** problems, and to keep working (even at reduced capacity) instead of stopping completely."
+     },
+     {
+      "table": {
+       "head": [
+        "Word",
+        "Meaning",
+        "Example"
+       ],
+       "rows": [
+        [
+         "**Uncertainty**",
+         "We do not know what will happen.",
+         "A toy shop does not know how many of a new toy will sell."
+        ],
+        [
+         "**Threat**",
+         "Something that **could** cause harm.",
+         "A new import law could make materials more expensive."
+        ],
+        [
+         "**Disruption**",
+         "Something that **does** interrupt the flow.",
+         "A storm closes a port; ships cannot unload."
+        ],
+        [
+         "**Risk**",
+         "The chance of harm **combined with** how bad it would be (likelihood × impact).",
+         "A port strike is fairly likely and would delay many shipments."
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "A real Qatar example",
+       "text": "In June 2017 several neighbouring countries closed their borders and airspace to Qatar. Many imports had come by land through one border. Qatar quickly opened new sea and air routes, for example through Oman and Turkey, and grew local production such as dairy. This is resilience: **having other options and adapting fast**."
+      }
+     },
+     {
+      "p": "Ways to build resilience: **more than one supplier** for key items, safety stock of critical goods, **alternative transport routes**, and good information so problems are seen early."
+     }
+    ]
+   },
+   {
+    "h": "4. Scoring a risk, step by step",
+    "blocks": [
+     {
+      "p": "A simple and widely used way to compare risks is a **risk score**: give the likelihood and the impact a number from 1 (very low) to 5 (very high), then multiply."
+     },
+     {
+      "callout": {
+       "title": "Formula",
+       "text": "**Risk score = Likelihood × Impact** (from 1 to 25). **1–5 = low · 6–12 = medium · 15–25 = high**"
+      }
+     },
+     {
+      "steps": [
+       "**List the risk.** Our only cup supplier is in one country far away.",
+       "**Score the likelihood (1–5).** Shipping delays happen often → **4**.",
+       "**Score the impact (1–5).** With no cups, the café cannot sell → **5**.",
+       "**Multiply.** 4 × 5 = **20** → **high** risk. Act first on this one.",
+       "**Compare.** A risk of a delivery van breaking down: likelihood 2 × impact 3 = **6** → medium."
+      ]
+     },
+     {
+      "callout": {
+       "title": "Double-check",
+       "text": "The score can never be more than 25 (5 × 5) or less than 1. Rank the risks from highest to lowest score and deal with the highest first."
+      }
+     },
+     {
+      "list": [
+       "**Common mistake 1:** adding instead of multiplying (4 + 5 = 9 is wrong; 4 × 5 = 20).",
+       "**Common mistake 2:** only looking at likelihood. A rare risk with a huge impact can still be important."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "5. Seven steps of risk management",
+    "blocks": [
+     {
+      "steps": [
+       "**Identify** the risks: natural events, political problems, supplier failure, economic changes, cyber-attacks.",
+       "**Assess** each risk: how likely, and how big the impact? (Use the risk score.)",
+       "**Mitigate (prevent):** reduce the likelihood or impact before it happens, e.g. a second supplier or extra stock.",
+       "**Plan responses (react):** decide what to do if it happens, e.g. a backup route or standby supplier.",
+       "**Control and monitor:** watch supplier health, track shipments, set warning signals.",
+       "**Train and communicate:** everyone knows the plan and their role. Practise it.",
+       "**Review and update:** check the plan regularly (e.g. every year) and after big changes."
+      ]
+     },
+     {
+      "callout": {
+       "title": "Prevent vs react",
+       "text": "**Mitigation** happens **before** the problem (prevent or reduce it). A **response plan** is used **after** the problem starts (react quickly)."
+      }
+     }
+    ]
+   },
+   {
+    "h": "6. The bullwhip effect, step by step",
+    "blocks": [
+     {
+      "p": "The **bullwhip effect** is when a **small change** in customer demand becomes a **bigger and bigger change** in orders as we move up the chain: retailer → distributor → manufacturer → supplier. Like a whip: a small move of the hand makes a big move at the end."
+     },
+     {
+      "p": "**Why it happens:** each player sees only the orders from the next player, guesses that demand is rising, and orders extra \"just in case\"."
+     },
+     {
+      "callout": {
+       "title": "Formula",
+       "text": "**% change = (new − old) ÷ old × 100**"
+      }
+     },
+     {
+      "table": {
+       "head": [
+        "Player",
+        "Before",
+        "After",
+        "Step-by-step",
+        "% change"
+       ],
+       "rows": [
+        [
+         "Customers buy (umbrellas, rainy week)",
+         "100",
+         "110",
+         "(110 − 100) ÷ 100 × 100",
+         "**+10%**"
+        ],
+        [
+         "Retailer orders",
+         "100",
+         "130",
+         "(130 − 100) ÷ 100 × 100",
+         "**+30%**"
+        ],
+        [
+         "Distributor orders",
+         "100",
+         "170",
+         "(170 − 100) ÷ 100 × 100",
+         "**+70%**"
+        ],
+        [
+         "Manufacturer plans",
+         "100",
+         "250",
+         "(250 − 100) ÷ 100 × 100",
+         "**+150%**"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "Double-check",
+       "text": "Each % should be **bigger** than the one before it as you go up the chain: 10 → 30 → 70 → 150. The factory's change is 150 ÷ 10 = **15 times** bigger than the real change in customer demand."
+      }
+     },
+     {
+      "p": "**Result:** too much stock upstream, wasted money, and later sudden order cuts when the extra stock is not sold."
+     }
+    ]
+   },
+   {
+    "h": "7. Synchronising the chain",
+    "blocks": [
+     {
+      "p": "A **synchronised supply chain** works like a **relay race**: every runner (supplier, manufacturer, distributor, retailer) passes the baton (goods and information) smoothly and on time to the next one."
+     },
+     {
+      "list": [
+       "**Share real demand data** (for example, store sales) with everyone, so nobody has to guess.",
+       "**Communicate clearly and often**, so a short-term change is not mistaken for a long-term trend.",
+       "**Be able to react quickly**, so nobody needs to over-order \"just in case\"."
+      ]
+     },
+     {
+      "callout": {
+       "title": "In one sentence",
+       "text": "Synchronising the chain = **everyone sees the same information at the same time**. This is the best cure for the bullwhip effect."
+      }
+     }
+    ]
+   },
+   {
+    "h": "8. Own it or partner? Vertical integration",
+    "blocks": [
+     {
+      "p": "**Vertical integration** means a company **owns more than one stage** of its supply chain."
+     },
+     {
+      "table": {
+       "head": [
+        "",
+        "Backward integration",
+        "Forward integration"
+       ],
+       "rows": [
+        [
+         "**Direction**",
+         "Towards the **suppliers** (upstream)",
+         "Towards the **customers** (downstream)"
+        ],
+        [
+         "**What it means**",
+         "The company makes its own materials, or buys a supplier.",
+         "The company sells directly, with its own shops, website or delivery."
+        ],
+        [
+         "**Example**",
+         "A bakery chain buys a flour mill.",
+         "A perfume maker opens its own shops in Doha malls."
+        ],
+        [
+         "**Benefits**",
+         "Steady supply, control of quality, lower cost in the long run.",
+         "Controls price, brand and service; keeps more of the profit; direct customer feedback."
+        ],
+        [
+         "**Problems**",
+         "Needs a lot of money and new skills; hard to change if the market changes.",
+         "Running shops and delivery needs new skills, money and time; can lose focus on making."
+        ]
+       ]
+      }
+     },
+     {
+      "p": "**Using partners instead.** Many businesses choose **not** to integrate. They work with good suppliers, distributors, retailers and **3PLs**. Benefits: less investment, partners already have networks and technology, the business can **focus on what it does best**, and it stays **flexible** when demand changes."
+     },
+     {
+      "callout": {
+       "title": "Recommendation",
+       "text": "Integrate only a stage that is **critical** to your product and where you have the **money and skills**. For everything else, use strong partners."
+      }
+     }
+    ]
+   },
+   {
+    "h": "9. Where should the work be done? Four global choices",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "Choice",
+        "Meaning",
+        "Example"
+       ],
+       "rows": [
+        [
+         "**Insourcing**",
+         "Bring work **back inside** the company.",
+         "A retailer stops using a 3PL and opens its own warehouse."
+        ],
+        [
+         "**Outsourcing**",
+         "Give work to **another company**.",
+         "A brand pays a specialist factory to make its products."
+        ],
+        [
+         "**Offshoring**",
+         "Move work to **another country**, usually far away, often for lower cost.",
+         "A company moves production to a factory in Asia."
+        ],
+        [
+         "**Nearshoring**",
+         "Move work to a **nearby country**.",
+         "A Qatari company moves packaging production to a nearby GCC country, so deliveries are faster and easier to check."
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "Don't mix them up",
+       "text": "Outsourcing is about **who** does the work (another company). Offshoring and nearshoring are about **where** the work is done (another country). A company can do both: outsource to a factory abroad."
+      }
+     }
+    ]
+   },
+   {
+    "h": "10. Putting it together: choosing a strategy",
+    "blocks": [
+     {
+      "steps": [
+       "**Study customers, competitors and products.** What do customers value most? How predictable is demand?",
+       "**Choose the main strategy:** lean, agile or sustainable (or a mix).",
+       "**Check the risks:** score them and plan for the biggest ones. Build resilience.",
+       "**Connect the chain:** share information to avoid the bullwhip effect.",
+       "**Decide own vs partner, and where:** integrate, outsource, offshore or nearshore."
+      ]
+     },
+     {
+      "callout": {
+       "title": "Next session",
+       "text": "Session 3 turns the strategy into numbers: **planning and forecasting demand**."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "terms": [
+  {
+   "term": "Supply chain strategy",
+   "meaning": "The long-term plan for how the supply chain helps the business compete.",
+   "example": "Lowest cost, or fastest service?"
+  },
+  {
+   "term": "Customer value analysis",
+   "meaning": "Finding out what customers value most: quality, price, delivery time or service.",
+   "example": "A survey of café owners."
+  },
+  {
+   "term": "Product lifecycle",
+   "meaning": "How long a product stays in demand before it is replaced.",
+   "example": "Phones: short. Industrial pumps: long."
+  },
+  {
+   "term": "Profit margin",
+   "meaning": "How much of the price is left as profit after costs.",
+   "example": "Bottled water has a small margin."
+  },
+  {
+   "term": "Lean strategy",
+   "meaning": "Cutting waste and cost: just enough, just in time.",
+   "example": "Low stock of rice with steady demand."
+  },
+  {
+   "term": "Agile strategy",
+   "meaning": "Being fast and flexible to follow changing demand.",
+   "example": "A fashion shop changing styles every month."
+  },
+  {
+   "term": "Sustainable (green) strategy",
+   "meaning": "Reducing harm to the environment and treating people fairly.",
+   "example": "Reusable delivery crates."
+  },
+  {
+   "term": "Supply chain resilience",
+   "meaning": "The ability to prepare for, respond to and recover from problems.",
+   "example": "A second supplier and a backup route."
+  },
+  {
+   "term": "Uncertainty",
+   "meaning": "Not knowing what will happen.",
+   "example": "Unknown sales of a new product."
+  },
+  {
+   "term": "Threat",
+   "meaning": "Something that could cause harm.",
+   "example": "A possible new import tax."
+  },
+  {
+   "term": "Disruption",
+   "meaning": "Something that interrupts the normal flow.",
+   "example": "A storm closes the port."
+  },
+  {
+   "term": "Risk",
+   "meaning": "The chance of harm combined with how bad it would be.",
+   "example": "Likelihood 4 × impact 5 = 20."
+  },
+  {
+   "term": "Risk score",
+   "meaning": "Likelihood (1–5) × impact (1–5). 15 or more is high.",
+   "example": "2 × 3 = 6 (medium)."
+  },
+  {
+   "term": "Mitigation",
+   "meaning": "Actions before a problem to reduce its likelihood or impact.",
+   "example": "Using two suppliers."
+  },
+  {
+   "term": "Bullwhip effect",
+   "meaning": "Small changes in customer demand become bigger changes in orders up the chain.",
+   "example": "+10% sales → +150% factory plan."
+  },
+  {
+   "term": "Synchronised supply chain",
+   "meaning": "All players share information and work in step, like a relay race.",
+   "example": "Sharing store sales data with the factory."
+  },
+  {
+   "term": "Vertical integration",
+   "meaning": "A company owns more than one stage of its supply chain.",
+   "example": "Owning the farm, factory and shops."
+  },
+  {
+   "term": "Backward integration",
+   "meaning": "Owning stages towards the suppliers.",
+   "example": "A bakery buys a flour mill."
+  },
+  {
+   "term": "Forward integration",
+   "meaning": "Owning stages towards the customers.",
+   "example": "A brand opens its own shops."
+  },
+  {
+   "term": "Insourcing",
+   "meaning": "Bringing work back inside the company.",
+   "example": "Opening our own warehouse."
+  },
+  {
+   "term": "Outsourcing",
+   "meaning": "Giving work to another company.",
+   "example": "Using a 3PL for deliveries."
+  },
+  {
+   "term": "Offshoring",
+   "meaning": "Moving work to another country, usually far away.",
+   "example": "Production moved to Asia."
+  },
+  {
+   "term": "Nearshoring",
+   "meaning": "Moving work to a nearby country.",
+   "example": "Packaging made in a nearby GCC country."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What should a business study **before** choosing a supply chain strategy?",
+   "options": [
+    "Only its competitors' prices",
+    "Its customers, its competitors and its own products",
+    "Only the weather",
+    "Only its own costs"
+   ],
+   "answer": 1,
+   "why": "A strategy starts with understanding customers, competitors and our own products."
+  },
+  {
+   "q": "Demand is stable and profit margins are small. Which strategy fits best?",
+   "options": [
+    "Agile",
+    "Lean",
+    "Offshoring",
+    "Forward integration"
+   ],
+   "answer": 1,
+   "why": "Lean cuts waste and cost, and works best when demand is predictable."
+  },
+  {
+   "q": "A fashion shop changes its styles every month and demand is hard to predict. Which strategy fits best?",
+   "options": [
+    "Lean",
+    "Agile",
+    "Backward integration",
+    "Insourcing"
+   ],
+   "answer": 1,
+   "why": "Agile supply chains are flexible and react fast to changing tastes and short lifecycles."
+  },
+  {
+   "q": "Which situation most needs a sustainable (green) strategy?",
+   "options": [
+    "Customers care about the environment and laws are getting stricter",
+    "Demand changes every week",
+    "The company wants to own its suppliers",
+    "The product is very cheap"
+   ],
+   "answer": 0,
+   "why": "Eco-minded customers and stricter rules make sustainable practices important."
+  },
+  {
+   "q": "A storm closes the port and ships cannot unload. This is a…",
+   "options": [
+    "Threat",
+    "Disruption",
+    "Uncertainty",
+    "Margin"
+   ],
+   "answer": 1,
+   "why": "A disruption is something that actually interrupts the normal flow."
+  },
+  {
+   "q": "Likelihood 3, impact 4. What is the risk score?",
+   "options": [
+    "7",
+    "12",
+    "1",
+    "34"
+   ],
+   "answer": 1,
+   "why": "Risk score = likelihood × impact = 3 × 4 = 12 (medium)."
+  },
+  {
+   "q": "Adding a second supplier **before** any problem happens is…",
+   "options": [
+    "A response plan",
+    "Mitigation (prevention)",
+    "The bullwhip effect",
+    "Offshoring"
+   ],
+   "answer": 1,
+   "why": "Mitigation reduces the likelihood or impact before the problem happens."
+  },
+  {
+   "q": "Customer sales rise 10%, but the factory increases production 150%. This is…",
+   "options": [
+    "The bullwhip effect",
+    "Nearshoring",
+    "Lean strategy",
+    "A profit margin"
+   ],
+   "answer": 0,
+   "why": "The bullwhip effect: small changes at the customer end become big changes upstream."
+  },
+  {
+   "q": "Orders go from 200 to 260. What is the % change?",
+   "options": [
+    "+60%",
+    "+30%",
+    "+26%",
+    "+13%"
+   ],
+   "answer": 1,
+   "why": "(260 − 200) ÷ 200 × 100 = 30%."
+  },
+  {
+   "q": "What is the best way to reduce the bullwhip effect?",
+   "options": [
+    "Each company orders extra just in case",
+    "Share real demand information across the whole chain",
+    "Stop talking to suppliers",
+    "Change prices every day"
+   ],
+   "answer": 1,
+   "why": "When everyone sees the same real demand, nobody needs to guess and over-order."
+  },
+  {
+   "q": "A chocolate maker buys a cocoa farm. This is…",
+   "options": [
+    "Forward integration",
+    "Backward integration",
+    "Outsourcing",
+    "Nearshoring"
+   ],
+   "answer": 1,
+   "why": "Owning a stage towards the suppliers is backward integration."
+  },
+  {
+   "q": "A company moves its packaging production to a factory in a nearby country. This is…",
+   "options": [
+    "Insourcing",
+    "Nearshoring",
+    "Forward integration",
+    "Lean"
+   ],
+   "answer": 1,
+   "why": "Nearshoring moves work to a nearby country."
+  }
+ ],
+ "workbook": {
+  "intro": "Every task follows the Session 2 slides. Tap your answers, then press Check. Your first check is your score. Then write tasks A to C and submit.",
+  "tasks": [
+   {
+    "id": "T1",
+    "type": "pick",
+    "slide": 4,
+    "stage": "Plan",
+    "title": "What does the customer value most?",
+    "intro": "Read what each customer says. What do they value **most**?",
+    "options": [
+     "Quality",
+     "Price",
+     "Delivery time",
+     "Service"
+    ],
+    "items": [
+     {
+      "text": "“I need the spare part today, or my machine stops.”",
+      "answer": "Delivery time"
+     },
+     {
+      "text": "“I always buy the cheapest rice in the shop.”",
+      "answer": "Price"
+     },
+     {
+      "text": "“The juice must taste fresh every time, or I will change brand.”",
+      "answer": "Quality"
+     },
+     {
+      "text": "“I chose this store because returns are easy and staff help me.”",
+      "answer": "Service"
+     },
+     {
+      "text": "“I compare prices on three apps before I order.”",
+      "answer": "Price"
+     },
+     {
+      "text": "“The air conditioner must come with installation and maintenance.”",
+      "answer": "Service"
+     }
+    ]
+   },
+   {
+    "id": "T2",
+    "type": "pick",
+    "slide": 6,
+    "stage": "Plan",
+    "title": "Lean, agile or sustainable?",
+    "intro": "Which strategy fits each business **best**?",
+    "options": [
+     "Lean",
+     "Agile",
+     "Sustainable"
+    ],
+    "items": [
+     {
+      "text": "A bottled water company: steady demand all year, very small margins",
+      "answer": "Lean"
+     },
+     {
+      "text": "A phone accessories shop: new phone models every few months",
+      "answer": "Agile"
+     },
+     {
+      "text": "A grocery chain whose customers ask for less plastic, with new rules on waste",
+      "answer": "Sustainable"
+     },
+     {
+      "text": "A gift shop with very different products for Eid, National Day and Ramadan",
+      "answer": "Agile"
+     },
+     {
+      "text": "A detergent maker: stable orders, wants to cut storage and transport costs",
+      "answer": "Lean"
+     },
+     {
+      "text": "A factory that uses a lot of energy and wants to reduce its carbon footprint",
+      "answer": "Sustainable"
+     }
+    ]
+   },
+   {
+    "id": "T3",
+    "type": "match",
+    "slide": 7,
+    "stage": "Source",
+    "title": "Uncertainty, threat, disruption or risk?",
+    "intro": "Match each word to its example.",
+    "items": [
+     {
+      "text": "Uncertainty",
+      "answer": "We do not know how many units of a new snack will sell"
+     },
+     {
+      "text": "Threat",
+      "answer": "A new tax on imported packaging might start next year"
+     },
+     {
+      "text": "Disruption",
+      "answer": "A sandstorm stops all trucks on the road today"
+     },
+     {
+      "text": "Risk",
+      "answer": "Our main supplier often ships late, and a late shipment would stop production"
+     }
+    ]
+   },
+   {
+    "id": "T4",
+    "type": "order",
+    "slide": 11,
+    "stage": "Make",
+    "title": "Seven steps of risk management",
+    "intro": "Tap the steps in the right order.",
+    "items": [
+     {
+      "text": "Identify: list what could go wrong"
+     },
+     {
+      "text": "Assess: score likelihood and impact"
+     },
+     {
+      "text": "Mitigate: add a second supplier before problems happen"
+     },
+     {
+      "text": "Plan responses: agree a backup route if the port closes"
+     },
+     {
+      "text": "Control: monitor suppliers and shipments every week"
+     },
+     {
+      "text": "Train: practise the plan with the team"
+     },
+     {
+      "text": "Review: update the plan every year"
+     }
+    ]
+   },
+   {
+    "id": "T5",
+    "type": "calc",
+    "slide": "10, 13",
+    "stage": "Deliver",
+    "title": "Risk scores and the bullwhip effect",
+    "intro": "Type the answer as a number. For % change, type the number only (30, not 30%).",
+    "items": [
+     {
+      "text": "Risk: likelihood 4, impact 5. What is the risk score?",
+      "answer": 20,
+      "tol": 0.5,
+      "unit": "",
+      "why": "4 × 5 = 20 → high risk"
+     },
+     {
+      "text": "Risk: likelihood 2, impact 3. What is the risk score?",
+      "answer": 6,
+      "tol": 0.5,
+      "unit": "",
+      "why": "2 × 3 = 6 → medium risk"
+     },
+     {
+      "text": "Customers bought 200 bottles last week and 220 this week. What is the % change?",
+      "answer": 10,
+      "tol": 0.5,
+      "unit": "%",
+      "why": "(220 − 200) ÷ 200 × 100 = 10%"
+     },
+     {
+      "text": "The retailer's order went from 200 to 260. What is the % change?",
+      "answer": 30,
+      "tol": 0.5,
+      "unit": "%",
+      "why": "(260 − 200) ÷ 200 × 100 = 30%"
+     },
+     {
+      "text": "The distributor's order went from 200 to 340. What is the % change?",
+      "answer": 70,
+      "tol": 0.5,
+      "unit": "%",
+      "why": "(340 − 200) ÷ 200 × 100 = 70%"
+     },
+     {
+      "text": "The customer change was +10% and the factory's change was +150%. How many times bigger is the factory's change?",
+      "answer": 15,
+      "tol": 0.05,
+      "unit": "times",
+      "why": "150 ÷ 10 = 15 times: the bullwhip effect"
+     }
+    ]
+   },
+   {
+    "id": "T6",
+    "type": "pick",
+    "slide": 15,
+    "stage": "Deliver",
+    "title": "Integrate or partner?",
+    "intro": "Is each decision **backward integration**, **forward integration** or **using a partner**?",
+    "options": [
+     "Backward integration",
+     "Forward integration",
+     "Using a partner"
+    ],
+    "items": [
+     {
+      "text": "A dairy company buys its own cattle farm",
+      "answer": "Backward integration"
+     },
+     {
+      "text": "A juice factory opens its own juice bars in malls",
+      "answer": "Forward integration"
+     },
+     {
+      "text": "A shoe brand pays a 3PL to store and deliver its orders",
+      "answer": "Using a partner"
+     },
+     {
+      "text": "A furniture maker starts selling online directly to customers",
+      "answer": "Forward integration"
+     },
+     {
+      "text": "A bakery chain builds its own flour mill",
+      "answer": "Backward integration"
+     },
+     {
+      "text": "A perfume maker sells through big department stores",
+      "answer": "Using a partner"
+     }
+    ]
+   },
+   {
+    "id": "T7",
+    "type": "match",
+    "slide": 18,
+    "stage": "Return",
+    "title": "Four global choices",
+    "intro": "Match each choice to its example.",
+    "items": [
+     {
+      "text": "Insourcing",
+      "answer": "A retailer stops using a 3PL and opens its own warehouse"
+     },
+     {
+      "text": "Outsourcing",
+      "answer": "A brand pays another company to make its products"
+     },
+     {
+      "text": "Offshoring",
+      "answer": "A company moves production to a factory far away in Asia"
+     },
+     {
+      "text": "Nearshoring",
+      "answer": "A Qatari company moves production to a nearby GCC country"
+     }
+    ]
+   }
+  ],
+  "written": [
+   {
+    "id": "A",
+    "slide": 6,
+    "title": "Choose a strategy",
+    "prompt": "Choose a company you know (your workplace or a well-known brand in Qatar). Which strategy fits it best: lean, agile or sustainable? Give two reasons. (40–60 words)",
+    "frame": "“For ___, I recommend a ___ strategy because (1) ___ and (2) ___. One action they could take is ___.”"
+   },
+   {
+    "id": "B",
+    "slide": "9–11",
+    "title": "Score and manage one risk",
+    "prompt": "Name one real risk for a supply chain you know. Score its likelihood and impact (1–5), calculate the risk score, and write one mitigation and one response plan.",
+    "frame": "“Risk: ___. Likelihood ___ × impact ___ = ___ (low / medium / high). Mitigation (before): ___. Response (if it happens): ___.”"
+   },
+   {
+    "id": "C",
+    "slide": 15,
+    "title": "Own it or partner?",
+    "prompt": "A Doha bakery chain is thinking about buying its own flour mill. Give one benefit and one problem, then give your recommendation.",
+    "frame": "“This is ___ integration. One benefit is ___. One problem is ___. I recommend ___ because ___.”"
+   }
+  ]
+ },
+ "exit": {
+  "questions": [
+   {
+    "id": "e1",
+    "kind": "short",
+    "prompt": "One thing I learned today:"
+   },
+   {
+    "id": "e2",
+    "kind": "short",
+    "prompt": "One thing that is still not clear:"
+   },
+   {
+    "id": "e3",
+    "kind": "choice",
+    "prompt": "How confident are you with today's topic?",
+    "options": [
+     "1 – Not yet",
+     "2",
+     "3",
+     "4",
+     "5 – Very confident"
+    ]
+   }
+  ]
+ }
+}
