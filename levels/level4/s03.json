@@ -1,0 +1,966 @@
+{
+ "n": 3,
+ "goals": [
+  "Name the seven plans in supply chain planning, in order.",
+  "Tell qualitative and quantitative forecasting apart, and say when to use each.",
+  "Calculate a simple moving average, a weighted moving average and a forecast from a causal equation, step by step.",
+  "Adjust a forecast for seasons, trends and competitors, and explain demand planning and collaboration.",
+  "Compare required and available resources, and calculate a capacity gap.",
+  "Explain sourcing, production, delivery and return planning, and how supply chain finance helps cash flow."
+ ],
+ "handout": {
+  "intro": "Planning turns the strategy into numbers. This session starts with forecasting demand (with step-by-step maths), then checks resources, and plans sourcing, production, delivery, returns and money.",
+  "sections": [
+   {
+    "h": "1. Seven plans, one after another",
+    "blocks": [
+     {
+      "p": "Session 2 chose the **strategy**. Planning turns it into **numbers and actions**. Each plan uses the one before it."
+     },
+     {
+      "steps": [
+       "**Demand forecasting and planning**: how much will customers buy?",
+       "**Resource requirements planning**: what people, machines, materials and money do we need, and what do we already have?",
+       "**Sourcing planning**: what must we buy, from whom, and when?",
+       "**Production planning**: when, where and how will we make it?",
+       "**Delivery planning**: how will products reach customers?",
+       "**Return planning**: what happens when products come back?",
+       "**Supply chain finance planning**: how will money flow so everyone has enough cash?"
+      ]
+     },
+     {
+      "callout": {
+       "title": "Remember",
+       "text": "Everything starts with the **demand forecast**. If the forecast is wrong, every plan after it is wrong too."
+      }
+     }
+    ]
+   },
+   {
+    "h": "2. Two kinds of forecasting",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "",
+        "Qualitative",
+        "Quantitative"
+       ],
+       "rows": [
+        [
+         "**Based on**",
+         "People’s knowledge and opinions",
+         "Numbers from the past (sales data)"
+        ],
+        [
+         "**Use when**",
+         "There is **little or no past data**, e.g. a new product",
+         "There is **plenty of past data**"
+        ],
+        [
+         "**Methods**",
+         "**Expert opinion** · **market research** (surveys, interviews, focus groups) · **Delphi method**",
+         "**Simple moving average** · **weighted moving average** · **causal model**"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "The Delphi method",
+       "text": "A panel of experts answer questions **in several rounds**. After each round a facilitator shares a summary, and the experts can change their answers. The rounds continue until the group **agrees**."
+      }
+     },
+     {
+      "p": "Good forecasting follows three steps: **1) forecast** with a method, **2) adjust** with market and customer insights, **3) plan** stock and production to match."
+     }
+    ]
+   },
+   {
+    "h": "3. Simple moving average (SMA), step by step",
+    "blocks": [
+     {
+      "p": "The SMA is the **ordinary average** of the last few periods. It smooths out ups and downs."
+     },
+     {
+      "callout": {
+       "title": "Formula",
+       "text": "**SMA = sum of the last n periods ÷ n**"
+      }
+     },
+     {
+      "p": "A karak café sold **900** cups in January, **960** in February and **1,020** in March. Forecast April with a 3-month SMA."
+     },
+     {
+      "steps": [
+       "**Add the three months:** 900 + 960 + 1,020 = **2,880**",
+       "**Divide by the number of months:** 2,880 ÷ 3 = **960**",
+       "**Forecast for April = 960 cups.**"
+      ]
+     },
+     {
+      "callout": {
+       "title": "Double-check",
+       "text": "The average must be **between** the smallest (900) and the largest (1,020) number. 960 is in between ✓"
+      }
+     }
+    ]
+   },
+   {
+    "h": "4. Weighted moving average (WMA), step by step",
+    "blocks": [
+     {
+      "p": "The WMA gives **more weight to recent months**, because they usually tell us more about the near future."
+     },
+     {
+      "callout": {
+       "title": "Formula",
+       "text": "**WMA = (each month × its weight, added up) ÷ (sum of the weights)**"
+      }
+     },
+     {
+      "p": "Same café. Weights: January **1**, February **2**, March **3** (newest = biggest)."
+     },
+     {
+      "steps": [
+       "**Multiply each month by its weight:** 900 × 1 = 900 · 960 × 2 = 1,920 · 1,020 × 3 = 3,060",
+       "**Add the results:** 900 + 1,920 + 3,060 = **5,880**",
+       "**Add the weights:** 1 + 2 + 3 = **6**",
+       "**Divide:** 5,880 ÷ 6 = **980** cups"
+      ]
+     },
+     {
+      "callout": {
+       "title": "Double-check",
+       "text": "Sales are rising, so the WMA (980) should be **higher** than the SMA (960) and closer to the newest month (1,020) ✓"
+      }
+     },
+     {
+      "list": [
+       "**Common mistake 1:** dividing by the number of months (3) instead of the sum of the weights (6).",
+       "**Common mistake 2:** giving the biggest weight to the oldest month. The newest month gets the biggest weight."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "5. Causal model: forecast from a cause",
+    "blocks": [
+     {
+      "p": "A **causal model** says demand is **caused** by something else, for example advertising, price or the economy. The model is written as an equation."
+     },
+     {
+      "callout": {
+       "title": "Formula",
+       "text": "**Sales = a + b × cause.** a = sales when the cause is 0 (the starting point). b = how much sales change for each 1 unit of the cause."
+      }
+     },
+     {
+      "p": "A juice brand finds: **Sales (cartons) = 200 + 15 × advertising budget (in QAR thousands)**. Next month it plans to spend **QAR 40,000**."
+     },
+     {
+      "steps": [
+       "**Write the cause in the right unit:** QAR 40,000 = **40** thousand",
+       "**Multiply first:** 15 × 40 = **600**",
+       "**Then add a:** 200 + 600 = **800** cartons"
+      ]
+     },
+     {
+      "callout": {
+       "title": "Double-check",
+       "text": "With no advertising, sales would be 200. With more advertising, sales must be **higher** than 200 ✓. You only need to **use** a given equation; you do not need to create it."
+      }
+     },
+     {
+      "p": "**Common mistake:** adding before multiplying ((200 + 15) × 40 = 8,600 ✗). Always multiply first."
+     }
+    ]
+   },
+   {
+    "h": "6. Adjust the forecast with real-world insights",
+    "blocks": [
+     {
+      "p": "Numbers from the past do not know about the future. Adjust the forecast for:"
+     },
+     {
+      "table": {
+       "head": [
+        "Factor",
+        "Qatar example",
+        "Effect"
+       ],
+       "rows": [
+        [
+         "**Seasons and events**",
+         "Ramadan, Eid, summer heat, National Day (18 December)",
+         "Demand for dates, water, ice cream or flags goes up"
+        ],
+        [
+         "**Market and customer trends**",
+         "More customers want eco-friendly packaging",
+         "Demand moves to new products"
+        ],
+        [
+         "**Competitors**",
+         "A rival launches a cheaper juice",
+         "Our sales may fall"
+        ],
+        [
+         "**The economy**",
+         "Customers spend less in a slowdown",
+         "Demand for luxury items falls"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "**Example, step by step:** the SMA forecast is **2,000** bottles. In Ramadan, sales are usually **25% higher**."
+     },
+     {
+      "steps": [
+       "**Find the increase:** 2,000 × 25 ÷ 100 = **500**",
+       "**Add it:** 2,000 + 500 = **2,500** bottles",
+       "**Quick way:** 2,000 × 1.25 = 2,500 ✓"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "7. Demand planning and collaboration",
+    "blocks": [
+     {
+      "p": "**Demand planning** turns the forecast into a decision: how much will we actually make and stock? A business may plan to meet **all** of the forecast (to sell as much as possible) or only **part** of it (to avoid waste)."
+     },
+     {
+      "p": "Example: a bakery forecasts **100** cakes for Eid. It could bake all 100, or bake **80** to avoid throwing away unsold cakes."
+     },
+     {
+      "list": [
+       "**Collaborate with suppliers:** share the forecast so they can plan materials in time.",
+       "**Collaborate with customers:** big customers (e.g. a hypermarket chain) share their own forecasts. This is very useful between businesses (**B2B**).",
+       "**Use technology:** shared online platforms let suppliers, makers and retailers see the same data in real time."
+      ]
+     },
+     {
+      "callout": {
+       "title": "Link to Session 2",
+       "text": "Sharing forecasts across the chain is exactly how we **reduce the bullwhip effect**."
+      }
+     }
+    ]
+   },
+   {
+    "h": "8. Resource requirements planning: do we have enough?",
+    "blocks": [
+     {
+      "p": "A **resource** is anything we use to run the supply chain: **people, machines, buildings, materials, stock and money**. We compare what we **need** with what we **have**."
+     },
+     {
+      "callout": {
+       "title": "Formulas",
+       "text": "**Capacity = output per hour × hours worked** · **Gap = required − available**"
+      }
+     },
+     {
+      "p": "A water factory must fill **120** cartons a day. Its machine fills **12** cartons an hour and runs **8** hours a day."
+     },
+     {
+      "steps": [
+       "**Available capacity:** 12 × 8 = **96** cartons a day",
+       "**Gap:** 120 − 96 = **24** cartons short",
+       "**Extra hours needed:** 24 ÷ 12 = **2** hours of overtime a day",
+       "**Choose an action:** overtime, a second shift, a second machine, or buying some cartons from another supplier"
+      ]
+     },
+     {
+      "callout": {
+       "title": "Double-check",
+       "text": "12 × (8 + 2) = 12 × 10 = 120 ✓. Also check the other limits: are there enough workers for 10 hours, and will materials arrive in time?"
+      }
+     }
+    ]
+   },
+   {
+    "h": "9. Sourcing planning",
+    "blocks": [
+     {
+      "p": "**Sourcing (procurement) planning** decides **what** we must buy, the **specification** (quality, quantity, delivery date), **from whom**, and **how**."
+     },
+     {
+      "table": {
+       "head": [
+        "Choice",
+        "Benefit",
+        "Risk"
+       ],
+       "rows": [
+        [
+         "**Single sourcing** (one supplier)",
+         "Lower cost, simpler, stronger relationship",
+         "If that supplier fails, we stop"
+        ],
+        [
+         "**Multiple sourcing** (several suppliers)",
+         "Spreads risk; backup if one fails",
+         "More work, maybe higher price"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "**Supplier selection criteria** help compare suppliers: **capability, reliability, cost, reputation and quality standards**."
+     }
+    ]
+   },
+   {
+    "h": "10. Production planning",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "",
+        "Centralised production",
+        "Distributed (spread-out) production"
+       ],
+       "rows": [
+        [
+         "**Meaning**",
+         "Make everything in **one** place",
+         "Make in **several** places, near customers"
+        ],
+        [
+         "**Best when**",
+         "Factories are very expensive to build",
+         "Customers need fast delivery and low transport cost"
+        ],
+        [
+         "**Downside**",
+         "Longer delivery times, higher transport cost",
+         "More factories to run"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "A business can also **split the steps** across factories (e.g. bottles made in one plant, filled in another). This uses space and skills well, but creates more **work-in-process (WIP) inventory** (half-finished goods waiting or travelling) and more transport cost."
+     },
+     {
+      "callout": {
+       "title": "Plans change",
+       "text": "The first production plan is usually a **draft**. Prices, materials and demand change, so the plan is updated as we go."
+      }
+     }
+    ]
+   },
+   {
+    "h": "11. Delivery planning: five steps",
+    "blocks": [
+     {
+      "steps": [
+       "**Understand customer needs:** what, how fast, which delivery time slots?",
+       "**Analyse the product:** chilled food needs fast, cold trucks; furniture needs big vehicles and care.",
+       "**Choose delivery locations:** one central warehouse, or several near customer groups?",
+       "**Choose transport:** road, air, sea or rail (each has its own time and cost).",
+       "**Plan routes:** shortest and quickest, avoiding traffic and restrictions (e.g. truck bans at peak hours)."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "12. Return planning",
+    "blocks": [
+     {
+      "p": "Plan for returns **before** they happen. A return plan answers:"
+     },
+     {
+      "list": [
+       "**Rules:** how many days to return, what condition, what steps for the customer.",
+       "**Method:** courier, post or drop-off points.",
+       "**Customer:** refund or replacement, and how fast.",
+       "**Reasons:** record **why** items come back, to improve the product or the instructions.",
+       "**What next:** **resell**, use for **parts**, **refurbish** (repair to like-new) or **recycle** (recover materials such as copper and lithium from phones)."
+      ]
+     },
+     {
+      "callout": {
+       "title": "Why it matters",
+       "text": "A good return plan saves money, recovers value from returned items, keeps customers happy and protects the environment."
+      }
+     }
+    ]
+   },
+   {
+    "h": "13. Supply chain finance, step by step",
+    "blocks": [
+     {
+      "p": "**Supply chain finance** helps money flow so sellers and buyers both have enough cash. Three parties: the **seller**, the **buyer** and a **bank (financial institution)**."
+     },
+     {
+      "steps": [
+       "The seller delivers goods and sends an **invoice**: **QAR 100,000**, to be paid in **90 days**.",
+       "The buyer **approves** the invoice.",
+       "The bank pays the seller **now**, minus a small fee (say **2%**): fee = 100,000 × 2 ÷ 100 = **QAR 2,000**. The seller receives 100,000 − 2,000 = **QAR 98,000** today.",
+       "On day 90, the buyer pays the bank the full **QAR 100,000**."
+      ]
+     },
+     {
+      "callout": {
+       "title": "Who gains?",
+       "text": "The **seller** gets cash early (better cash flow). The **buyer** still pays later. The **bank** earns the fee. **Islamic supply chain finance** works in a similar way, using arrangements that follow Islamic principles."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "terms": [
+  {
+   "term": "Supply chain planning",
+   "meaning": "Turning the strategy into plans: demand, resources, sourcing, production, delivery, returns and finance.",
+   "example": "Planning for Ramadan sales."
+  },
+  {
+   "term": "Demand forecasting",
+   "meaning": "Estimating how much customers will buy in the future.",
+   "example": "960 cups in April."
+  },
+  {
+   "term": "Qualitative forecasting",
+   "meaning": "Forecasting from people’s knowledge and opinions; used when there is little data.",
+   "example": "Asking experts about a new product."
+  },
+  {
+   "term": "Quantitative forecasting",
+   "meaning": "Forecasting from past numbers using maths.",
+   "example": "Moving averages."
+  },
+  {
+   "term": "Delphi method",
+   "meaning": "Experts answer in several rounds, see a summary, and revise until they agree.",
+   "example": "A panel forecasting demand for electric cars."
+  },
+  {
+   "term": "Market research",
+   "meaning": "Collecting information from customers with surveys, interviews or focus groups.",
+   "example": "A survey of café owners."
+  },
+  {
+   "term": "Simple moving average (SMA)",
+   "meaning": "The ordinary average of the last few periods.",
+   "example": "(900 + 960 + 1,020) ÷ 3 = 960"
+  },
+  {
+   "term": "Weighted moving average (WMA)",
+   "meaning": "An average that gives more weight to recent periods.",
+   "example": "5,880 ÷ 6 = 980"
+  },
+  {
+   "term": "Causal model",
+   "meaning": "A forecast based on a cause, such as advertising: Sales = a + b × cause.",
+   "example": "200 + 15 × 40 = 800"
+  },
+  {
+   "term": "Seasonality",
+   "meaning": "Demand that rises and falls at the same times each year.",
+   "example": "More water sold in summer."
+  },
+  {
+   "term": "Demand planning",
+   "meaning": "Deciding how much of the forecast to make and stock, with partners.",
+   "example": "Baking 80 of 100 forecast cakes."
+  },
+  {
+   "term": "B2B",
+   "meaning": "Business to business: one company selling to another.",
+   "example": "A juice maker selling to a hypermarket."
+  },
+  {
+   "term": "Resource requirements planning",
+   "meaning": "Comparing the resources we need with what we have.",
+   "example": "People, machines, materials, money."
+  },
+  {
+   "term": "Capacity",
+   "meaning": "How much we can produce in a time period: output per hour × hours.",
+   "example": "12 × 8 = 96 a day"
+  },
+  {
+   "term": "Capacity gap",
+   "meaning": "Required output minus available capacity.",
+   "example": "120 − 96 = 24"
+  },
+  {
+   "term": "Sourcing planning",
+   "meaning": "Planning what to buy, the specification, from whom and when.",
+   "example": "Choosing two cap suppliers."
+  },
+  {
+   "term": "Single sourcing",
+   "meaning": "Buying an item from only one supplier.",
+   "example": "Lower cost, higher risk."
+  },
+  {
+   "term": "Multiple sourcing",
+   "meaning": "Buying an item from several suppliers to spread risk.",
+   "example": "Two bottle suppliers."
+  },
+  {
+   "term": "Centralised production",
+   "meaning": "Making all products in one place.",
+   "example": "One big factory."
+  },
+  {
+   "term": "Work-in-process (WIP) inventory",
+   "meaning": "Half-finished goods waiting or travelling between steps.",
+   "example": "Empty bottles moving to the filling plant."
+  },
+  {
+   "term": "Return planning",
+   "meaning": "Planning rules and actions for products that come back.",
+   "example": "Resell, parts, refurbish or recycle."
+  },
+  {
+   "term": "Refurbish",
+   "meaning": "Repair a used product so it works like new.",
+   "example": "A refurbished phone."
+  },
+  {
+   "term": "Supply chain finance",
+   "meaning": "A bank pays the seller early for an approved invoice; the buyer pays later.",
+   "example": "QAR 98,000 today instead of 100,000 in 90 days."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which plan comes **first** in supply chain planning?",
+   "options": [
+    "Delivery planning",
+    "Demand forecasting and planning",
+    "Return planning",
+    "Supply chain finance"
+   ],
+   "answer": 1,
+   "why": "Everything starts with the demand forecast; the other plans depend on it."
+  },
+  {
+   "q": "A company launches a brand-new product with no sales history. Which forecasting type fits best?",
+   "options": [
+    "Quantitative",
+    "Qualitative",
+    "Weighted moving average",
+    "Causal model only"
+   ],
+   "answer": 1,
+   "why": "With little or no past data, use qualitative methods like expert opinion and market research."
+  },
+  {
+   "q": "In the Delphi method, experts…",
+   "options": [
+    "vote once and stop",
+    "answer in several rounds and revise until they agree",
+    "only use sales data",
+    "never see each other's answers"
+   ],
+   "answer": 1,
+   "why": "Delphi uses repeated rounds with summaries until the panel reaches agreement."
+  },
+  {
+   "q": "Sales were 300, 330 and 360. What is the 3-month simple moving average?",
+   "options": [
+    "990",
+    "330",
+    "360",
+    "320"
+   ],
+   "answer": 1,
+   "why": "(300 + 330 + 360) ÷ 3 = 990 ÷ 3 = 330."
+  },
+  {
+   "q": "In a weighted moving average with weights 1, 2, 3, what do you divide by?",
+   "options": [
+    "3",
+    "6",
+    "The biggest month",
+    "100"
+   ],
+   "answer": 1,
+   "why": "Divide by the sum of the weights: 1 + 2 + 3 = 6."
+  },
+  {
+   "q": "Sales = 100 + 5 × advertising budget (QAR thousands). Budget = QAR 20,000. Forecast?",
+   "options": [
+    "105",
+    "200",
+    "2,100",
+    "125"
+   ],
+   "answer": 1,
+   "why": "Multiply first: 5 × 20 = 100; then 100 + 100 = 200."
+  },
+  {
+   "q": "Forecast 1,000 units; Ramadan sales are usually 20% higher. Adjusted forecast?",
+   "options": [
+    "1,020",
+    "1,200",
+    "800",
+    "1,002"
+   ],
+   "answer": 1,
+   "why": "1,000 × 20 ÷ 100 = 200; 1,000 + 200 = 1,200."
+  },
+  {
+   "q": "A machine makes 15 units an hour for 8 hours. You need 150 units. What is the gap?",
+   "options": [
+    "30",
+    "120",
+    "0",
+    "15"
+   ],
+   "answer": 0,
+   "why": "Capacity = 15 × 8 = 120; gap = 150 − 120 = 30."
+  },
+  {
+   "q": "What is the main risk of single sourcing?",
+   "options": [
+    "Too many suppliers to manage",
+    "If the one supplier fails, supply stops",
+    "Prices are always higher",
+    "It creates the bullwhip effect"
+   ],
+   "answer": 1,
+   "why": "With only one supplier there is no backup if it fails."
+  },
+  {
+   "q": "Customers need fast delivery and low transport cost in many regions. Which production plan fits?",
+   "options": [
+    "Centralised production",
+    "Distributed production",
+    "No production plan",
+    "Offshoring only"
+   ],
+   "answer": 1,
+   "why": "Making products in several places near customers gives faster, cheaper delivery."
+  },
+  {
+   "q": "Repairing a returned product so it works like new is called…",
+   "options": [
+    "Recycling",
+    "Refurbishing",
+    "Sourcing",
+    "Forecasting"
+   ],
+   "answer": 1,
+   "why": "Refurbishing repairs a used product to like-new condition."
+  },
+  {
+   "q": "In supply chain finance, who pays the seller early?",
+   "options": [
+    "The buyer",
+    "A bank or financial institution",
+    "The customer",
+    "The 3PL"
+   ],
+   "answer": 1,
+   "why": "The bank pays the seller early (minus a fee); the buyer pays the bank later."
+  }
+ ],
+ "workbook": {
+  "intro": "Every task follows the Session 3 slides. Tap or type your answers, then press Check. Your first check is your score. Then write tasks A to C and submit.",
+  "tasks": [
+   {
+    "id": "T1",
+    "type": "pick",
+    "slide": 5,
+    "stage": "Plan",
+    "title": "Qualitative or quantitative?",
+    "intro": "Is each method **qualitative** (people’s judgement) or **quantitative** (numbers)?",
+    "options": [
+     "Qualitative",
+     "Quantitative"
+    ],
+    "items": [
+     {
+      "text": "Asking five experienced sales managers what they expect",
+      "answer": "Qualitative"
+     },
+     {
+      "text": "Averaging the last three months of sales",
+      "answer": "Quantitative"
+     },
+     {
+      "text": "A survey of 200 customers about a new flavour",
+      "answer": "Qualitative"
+     },
+     {
+      "text": "Using Sales = 200 + 15 × advertising budget",
+      "answer": "Quantitative"
+     },
+     {
+      "text": "Experts answering in rounds until they agree (Delphi)",
+      "answer": "Qualitative"
+     },
+     {
+      "text": "A weighted average of last year’s monthly sales",
+      "answer": "Quantitative"
+     }
+    ]
+   },
+   {
+    "id": "T2",
+    "type": "calc",
+    "slide": "6–10",
+    "stage": "Plan",
+    "title": "Calculate the forecasts",
+    "intro": "Type the answer as a number (no commas needed). Round to 2 decimals if needed.",
+    "items": [
+     {
+      "text": "Sales: 400, 450, 500. What is the 3-month simple moving average?",
+      "answer": 450,
+      "tol": 0.5,
+      "unit": "units",
+      "why": "(400 + 450 + 500) ÷ 3 = 1,350 ÷ 3 = 450"
+     },
+     {
+      "text": "Same sales (400, 450, 500) with weights 1, 2, 3 (newest = 3). What is the weighted moving average?",
+      "answer": 466.67,
+      "tol": 0.5,
+      "unit": "units",
+      "why": "400×1 + 450×2 + 500×3 = 400 + 900 + 1,500 = 2,800; 2,800 ÷ 6 = 466.67"
+     },
+     {
+      "text": "Sales: 120, 130, 110, 140. What is the 4-month simple moving average?",
+      "answer": 125,
+      "tol": 0.5,
+      "unit": "units",
+      "why": "(120 + 130 + 110 + 140) ÷ 4 = 500 ÷ 4 = 125"
+     },
+     {
+      "text": "Sales = 100 + 8 × advertising budget (QAR thousands). The budget is QAR 25,000. Forecast?",
+      "answer": 300,
+      "tol": 0.5,
+      "unit": "units",
+      "why": "8 × 25 = 200; 100 + 200 = 300"
+     },
+     {
+      "text": "The forecast is 2,000 bottles. Ramadan sales are usually 25% higher. Adjusted forecast?",
+      "answer": 2500,
+      "tol": 0.5,
+      "unit": "bottles",
+      "why": "2,000 × 25 ÷ 100 = 500; 2,000 + 500 = 2,500"
+     }
+    ]
+   },
+   {
+    "id": "T3",
+    "type": "order",
+    "slide": 3,
+    "stage": "Source",
+    "title": "Seven plans in order",
+    "intro": "Tap the plans in the right order.",
+    "items": [
+     {
+      "text": "Demand forecasting and planning"
+     },
+     {
+      "text": "Resource requirements planning"
+     },
+     {
+      "text": "Sourcing planning"
+     },
+     {
+      "text": "Production planning"
+     },
+     {
+      "text": "Delivery planning"
+     },
+     {
+      "text": "Return planning"
+     },
+     {
+      "text": "Supply chain finance planning"
+     }
+    ]
+   },
+   {
+    "id": "T4",
+    "type": "calc",
+    "slide": 13,
+    "stage": "Make",
+    "title": "Do we have enough capacity?",
+    "intro": "A bakery must make **200** loaves a day. Its oven bakes **25** loaves an hour and runs **6** hours a day.",
+    "items": [
+     {
+      "text": "What is the available capacity per day?",
+      "answer": 150,
+      "tol": 0.5,
+      "unit": "loaves",
+      "why": "25 × 6 = 150"
+     },
+     {
+      "text": "What is the capacity gap?",
+      "answer": 50,
+      "tol": 0.5,
+      "unit": "loaves",
+      "why": "200 − 150 = 50"
+     },
+     {
+      "text": "How many extra oven hours are needed to close the gap?",
+      "answer": 2,
+      "tol": 0.05,
+      "unit": "hours",
+      "why": "50 ÷ 25 = 2 (check: 25 × 8 = 200 ✓)"
+     },
+     {
+      "text": "The bakery needs 9 bakers but has 6. How many more bakers are needed?",
+      "answer": 3,
+      "tol": 0.05,
+      "unit": "bakers",
+      "why": "9 − 6 = 3"
+     }
+    ]
+   },
+   {
+    "id": "T5",
+    "type": "pick",
+    "slide": "14–15",
+    "stage": "Make",
+    "title": "Which choice fits?",
+    "intro": "Choose the best option for each situation.",
+    "options": [
+     "Single sourcing",
+     "Multiple sourcing",
+     "Centralised production",
+     "Distributed production"
+    ],
+    "items": [
+     {
+      "text": "A very expensive factory that only makes sense to build once",
+      "answer": "Centralised production"
+     },
+     {
+      "text": "A critical part where a supplier failure would stop everything",
+      "answer": "Multiple sourcing"
+     },
+     {
+      "text": "Fresh bread that must reach many cities quickly and cheaply",
+      "answer": "Distributed production"
+     },
+     {
+      "text": "A cheap, simple item where one trusted supplier gives the best price",
+      "answer": "Single sourcing"
+     },
+     {
+      "text": "Bottled water sold across a big country with high transport costs",
+      "answer": "Distributed production"
+     }
+    ]
+   },
+   {
+    "id": "T6",
+    "type": "match",
+    "slide": 17,
+    "stage": "Return",
+    "title": "What should happen to the return?",
+    "intro": "Match each returned item to the best action.",
+    "items": [
+     {
+      "text": "An unopened jacket returned within 7 days",
+      "answer": "Resell"
+     },
+     {
+      "text": "A broken washing machine with a good motor",
+      "answer": "Use for parts"
+     },
+     {
+      "text": "A phone with a cracked screen that can be repaired",
+      "answer": "Refurbish"
+     },
+     {
+      "text": "An old phone that no longer works at all",
+      "answer": "Recycle the materials"
+     }
+    ]
+   },
+   {
+    "id": "T7",
+    "type": "calc",
+    "slide": 19,
+    "stage": "Deliver",
+    "title": "Supply chain finance",
+    "intro": "A seller sends an approved invoice of **QAR 50,000**, due in 60 days. A bank pays the seller today and charges a **2%** fee.",
+    "items": [
+     {
+      "text": "What is the bank’s fee?",
+      "answer": 1000,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "50,000 × 2 ÷ 100 = 1,000"
+     },
+     {
+      "text": "How much does the seller receive today?",
+      "answer": 49000,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "50,000 − 1,000 = 49,000"
+     },
+     {
+      "text": "How much does the buyer pay the bank on day 60?",
+      "answer": 50000,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "The buyer pays the full invoice: 50,000"
+     }
+    ]
+   }
+  ],
+  "written": [
+   {
+    "id": "A",
+    "slide": 7,
+    "title": "Forecast for your workplace",
+    "prompt": "Take three months of real or realistic sales for a product you know. Calculate the simple moving average and the weighted moving average (weights 1, 2, 3). Which forecast would you use, and why?",
+    "frame": "“Sales: ___, ___, ___. SMA = ___ ÷ 3 = ___. WMA = ___ ÷ 6 = ___. I would use the ___ because sales are ___.”"
+   },
+   {
+    "id": "B",
+    "slide": "12–13",
+    "title": "Close a capacity gap",
+    "prompt": "A Doha factory needs 300 units a day. Its line makes 30 units an hour for 8 hours. Calculate the gap and recommend one action, with a reason.",
+    "frame": "“Capacity = ___ × ___ = ___. Gap = ___ − ___ = ___. I recommend ___ because ___.”"
+   },
+   {
+    "id": "C",
+    "slide": 17,
+    "title": "Write a simple return plan",
+    "prompt": "Write a return plan for an online electronics shop in Qatar: the rules, the return method, refund or replacement, and what happens to returned items.",
+    "frame": "“Rules: ___. Method: ___. Customer gets: ___. Returned items are: ___.”"
+   }
+  ]
+ },
+ "exit": {
+  "questions": [
+   {
+    "id": "e1",
+    "kind": "short",
+    "prompt": "One thing I learned today:"
+   },
+   {
+    "id": "e2",
+    "kind": "short",
+    "prompt": "One thing that is still not clear:"
+   },
+   {
+    "id": "e3",
+    "kind": "choice",
+    "prompt": "How confident are you with today's topic?",
+    "options": [
+     "1 – Not yet",
+     "2",
+     "3",
+     "4",
+     "5 – Very confident"
+    ]
+   }
+  ]
+ }
+}
