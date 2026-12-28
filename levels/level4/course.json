@@ -60,7 +60,8 @@
       "type": "Teaching",
       "title": "Planning and forecasting demand",
       "short": "Planning",
-      "summary": "How to forecast demand, plan production and distribution, and keep supply and demand in balance."
+      "summary": "Forecasting demand (moving averages, causal model, seasonal adjustment), checking resources and capacity, and planning sourcing, production, delivery, returns and supply chain finance.",
+      "file": "s03.json"
     },
     {
       "n": 4,
