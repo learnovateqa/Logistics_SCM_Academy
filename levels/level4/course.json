@@ -78,7 +78,8 @@
       "type": "Teaching",
       "title": "Inventory: holding the right stock",
       "short": "Inventory",
-      "summary": "Why we hold stock, what it costs, and simple tools to decide how much to order and when."
+      "summary": "Why we keep stock, four types of inventory, ordering, holding and stockout costs, EOQ, safety stock and reorder point, ABC analysis, six stock techniques, audits and inventory KPIs.",
+      "file": "s05.json"
     },
     {
       "n": 6,

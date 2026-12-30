@@ -1,0 +1,968 @@
+{
+ "n": 5,
+ "goals": [
+  "Explain why businesses keep inventory, and name the four types.",
+  "Tell ordering, holding and stockout costs apart.",
+  "Calculate the economic order quantity (EOQ) and the yearly inventory costs, step by step.",
+  "Calculate safety stock and a reorder point.",
+  "Sort items with ABC analysis, and choose JIT, bulk buying, dropshipping, cross-docking, decoupling stock or VMI.",
+  "Calculate inventory KPIs: turnover, days on hand, fill rate, backorder rate and carry cost."
+ ],
+ "handout": {
+  "intro": "Inventory is the stock a business holds. This session covers why we keep it, the four types, its costs, how much to order (EOQ), safety stock, ABC analysis, six techniques, audits and inventory KPIs, with step-by-step maths.",
+  "sections": [
+   {
+    "h": "1. Why keep inventory?",
+    "blocks": [
+     {
+      "p": "**Inventory** (stock) is the goods and materials a business holds to sell or to use in production. **Inventory management** means ordering, storing and using that stock well."
+     },
+     {
+      "table": {
+       "head": [
+        "Too much stock",
+        "Too little stock"
+       ],
+       "rows": [
+        [
+         "High storage costs, money tied up",
+         "**Stockouts**: empty shelves"
+        ],
+        [
+         "Goods expire or go out of date",
+         "Lost sales and unhappy customers"
+        ],
+        [
+         "Needs more space and insurance",
+         "Production may stop"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "In simple words",
+       "text": "Inventory is a **buffer** (a cushion) against surprises in demand and supply. The job is to find the **right balance**: not too much, not too little."
+      }
+     }
+    ]
+   },
+   {
+    "h": "2. Four types of inventory",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "Type",
+        "Meaning",
+        "Doha bakery example"
+       ],
+       "rows": [
+        [
+         "**Raw materials**",
+         "Basic materials we buy to make products",
+         "Flour, sugar, yeast"
+        ],
+        [
+         "**Work-in-progress (WIP)**",
+         "Products that are started but not finished",
+         "Dough rising before baking"
+        ],
+        [
+         "**Finished goods**",
+         "Products ready to sell",
+         "Packed bread on the shelf"
+        ],
+        [
+         "**MRO** (maintenance, repair and operations)",
+         "Items that support production but are not part of the product",
+         "Oven spare parts, cleaning supplies, gloves"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "**Tip:** ask “Will it end up **inside** the product?” If **no**, it is MRO."
+     }
+    ]
+   },
+   {
+    "h": "3. Three inventory costs",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "Cost",
+        "Meaning",
+        "Examples"
+       ],
+       "rows": [
+        [
+         "**Ordering cost**",
+         "The cost **each time** we place an order. It is the same whether the order is big or small.",
+         "Paperwork and payment, shipping, unloading and checking, finding suppliers"
+        ],
+        [
+         "**Holding (carrying) cost**",
+         "The cost of **keeping** stock in storage",
+         "Rent, insurance, taxes, loss of value, goods going out of date, spoiling or stolen"
+        ],
+        [
+         "**Stockout cost**",
+         "The cost of **not having** stock when customers want it. It is not in the accounts and is hard to measure.",
+         "Lost sales, customers going to competitors"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "The balance",
+       "text": "**Big orders, few times a year** → low ordering cost but **high holding cost**. **Small orders, many times** → low holding cost but **high ordering cost**. EOQ finds the best middle point."
+      }
+     }
+    ]
+   },
+   {
+    "h": "4. Economic order quantity (EOQ), step by step",
+    "blocks": [
+     {
+      "p": "**EOQ** is the order size that makes **ordering cost + holding cost** as low as possible."
+     },
+     {
+      "callout": {
+       "title": "Formula",
+       "text": "**EOQ = √(2 × D × S ÷ H)**. D = yearly demand (units) · S = cost per order · H = holding cost per unit per year"
+      }
+     },
+     {
+      "p": "A café chain uses **3,600** packs of cups a year. Each order costs **QAR 100**. Holding one pack for a year costs **QAR 2**."
+     },
+     {
+      "steps": [
+       "**Multiply the top:** 2 × 3,600 × 100 = **720,000**",
+       "**Divide by H:** 720,000 ÷ 2 = **360,000**",
+       "**Square root:** √360,000 = **600** packs per order",
+       "**Orders per year:** D ÷ EOQ = 3,600 ÷ 600 = **6 orders**",
+       "**Ordering cost:** 6 × 100 = **QAR 600**",
+       "**Average stock:** EOQ ÷ 2 = 600 ÷ 2 = **300** packs (stock goes from 600 down to almost 0)",
+       "**Holding cost:** 300 × 2 = **QAR 600**",
+       "**Total inventory cost:** 600 + 600 = **QAR 1,200** a year"
+      ]
+     },
+     {
+      "callout": {
+       "title": "Double-check",
+       "text": "At the EOQ, **ordering cost = holding cost** (600 = 600) ✓. If they are very different, check your maths."
+      }
+     },
+     {
+      "p": "**Common mistakes:** forgetting the **2**; forgetting the **square root**; using EOQ instead of **EOQ ÷ 2** for average stock."
+     }
+    ]
+   },
+   {
+    "h": "5. Safety stock and the reorder point",
+    "blocks": [
+     {
+      "p": "**Safety stock** is extra stock kept in case **demand jumps** or **deliveries are late**."
+     },
+     {
+      "callout": {
+       "title": "Formulas",
+       "text": "**Safety stock = (maximum daily sales × maximum lead time) − (average daily sales × average lead time)**. **Reorder point = (average daily sales × average lead time) + safety stock**"
+      }
+     },
+     {
+      "p": "A shop sells about **20** bottles of perfume oil a day (up to **30** on busy days). Delivery usually takes **5** days, but can take up to **8** days."
+     },
+     {
+      "steps": [
+       "**Maximum units needed:** 30 × 8 = **240**",
+       "**Average units needed:** 20 × 5 = **100**",
+       "**Safety stock:** 240 − 100 = **140** bottles",
+       "**Reorder point:** 100 + 140 = **240** bottles. When stock falls to 240, place a new order."
+      ]
+     },
+     {
+      "callout": {
+       "title": "In simple words",
+       "text": "Safety stock covers the **worst case**. The **lead time** is the number of days between ordering and receiving."
+      }
+     }
+    ]
+   },
+   {
+    "h": "6. ABC analysis: focus on what matters",
+    "blocks": [
+     {
+      "p": "**ABC analysis** sorts items by their **annual consumption value** so that we watch the most valuable items most closely."
+     },
+     {
+      "callout": {
+       "title": "Formula",
+       "text": "**Annual consumption value = cost per unit × units used (or sold) per year**"
+      }
+     },
+     {
+      "table": {
+       "head": [
+        "Item (electronics shop)",
+        "Working",
+        "Value (QAR)",
+        "Class"
+       ],
+       "rows": [
+        [
+         "Smartphones",
+         "2,000 × 150",
+         "300,000",
+         "**A**: watch closely, count often"
+        ],
+        [
+         "Chargers",
+         "50 × 2,000",
+         "100,000",
+         "**B**: medium attention"
+        ],
+        [
+         "Phone cases",
+         "20 × 1,500",
+         "30,000",
+         "**C**: simple control"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "**Careful:** sell many units does **not** mean class A. Phone cases sell 1,500 units but are worth the least, so they are **C**."
+     }
+    ]
+   },
+   {
+    "h": "7. Six ways to manage stock",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "Technique",
+        "How it works",
+        "Best when"
+       ],
+       "rows": [
+        [
+         "**Just-in-time (JIT)**",
+         "Receive goods only **when needed** (e.g. 100 frames each week for 100 bicycles)",
+         "Demand is stable and suppliers are very reliable"
+        ],
+        [
+         "**Bulk buying**",
+         "Buy large amounts for a **lower unit price**",
+         "High demand and a long shelf life (canned food, office supplies)"
+        ],
+        [
+         "**Dropshipping**",
+         "We sell; the **supplier ships directly** to the customer. We hold no stock.",
+         "New or small online shops"
+        ],
+        [
+         "**Cross-docking**",
+         "Goods move from incoming trucks **straight to outgoing trucks**, with no storage",
+         "Fresh food going to many stores"
+        ],
+        [
+         "**Decoupling inventory**",
+         "A buffer **between production steps**, like a spare tyre",
+         "One machine breaking should not stop the whole line"
+        ],
+        [
+         "**Vendor managed inventory (VMI)**",
+         "The **supplier** watches our stock and refills it",
+         "We trust the supplier and share sales data"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "Remember",
+       "text": "JIT and dropshipping **cut** holding costs. Safety stock and decoupling stock **add** stock on purpose to protect us."
+      }
+     }
+    ]
+   },
+   {
+    "h": "8. Audits and tracking",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "Audit",
+        "How it works"
+       ],
+       "rows": [
+        [
+         "**Physical count**",
+         "Count **all** stock at one time, often once a year"
+        ],
+        [
+         "**Cycle counting**",
+         "Count a **small part** of the stock regularly, e.g. one aisle every day"
+        ],
+        [
+         "**Spot checking**",
+         "Count one item **at random**, e.g. if theft is suspected"
+        ]
+       ]
+      }
+     },
+     {
+      "list": [
+       "**Barcodes and scanners:** fast and fewer typing mistakes.",
+       "**RFID tags:** read by radio from a distance, without seeing the label.",
+       "**Inventory software:** joins all the data, automates tasks and helps forecasting."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "9. Inventory KPIs, step by step",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "KPI",
+        "Formula",
+        "Example",
+        "Good when"
+       ],
+       "rows": [
+        [
+         "**Inventory turnover**",
+         "cost of goods sold (COGS) ÷ average inventory value",
+         "1,000,000 ÷ 125,000 = **8 times** a year",
+         "High"
+        ],
+        [
+         "**Days on hand (DOH)**",
+         "365 ÷ turnover",
+         "365 ÷ 8 = **about 46 days**",
+         "Low"
+        ],
+        [
+         "**Fill rate**",
+         "orders filled completely ÷ total orders × 100",
+         "190 ÷ 200 × 100 = **95%**",
+         "High"
+        ],
+        [
+         "**Backorder rate**",
+         "orders delayed (not in stock) ÷ total orders × 100",
+         "50 ÷ 500 × 100 = **10%**",
+         "Low"
+        ],
+        [
+         "**Stockout frequency**",
+         "how often items are out of stock",
+         "**20 days** in a year",
+         "Low"
+        ],
+        [
+         "**Carry cost**",
+         "holding cost ÷ inventory value × 100",
+         "10,000 ÷ 100,000 × 100 = **10%**",
+         "Low"
+        ]
+       ]
+      }
+     },
+     {
+      "callout": {
+       "title": "In simple words",
+       "text": "Turnover = how many times we **sell and replace** our stock in a year. If turnover goes **up**, days on hand goes **down**."
+      }
+     },
+     {
+      "p": "**Common mistake:** in turnover, use **cost of goods sold**, not sales revenue."
+     }
+    ]
+   }
+  ]
+ },
+ "terms": [
+  {
+   "term": "Inventory",
+   "meaning": "Goods and materials a business holds to sell or use in production.",
+   "example": "Flour, bread, spare parts."
+  },
+  {
+   "term": "Stockout",
+   "meaning": "Having no stock when a customer wants to buy.",
+   "example": "An empty shelf."
+  },
+  {
+   "term": "Raw materials",
+   "meaning": "Basic materials used to make products.",
+   "example": "Flour."
+  },
+  {
+   "term": "Work-in-progress (WIP)",
+   "meaning": "Products that are started but not finished.",
+   "example": "Dough rising."
+  },
+  {
+   "term": "Finished goods",
+   "meaning": "Products ready to sell.",
+   "example": "Packed bread."
+  },
+  {
+   "term": "MRO",
+   "meaning": "Maintenance, repair and operations items that support production but are not part of the product.",
+   "example": "Oven spare parts."
+  },
+  {
+   "term": "Ordering cost",
+   "meaning": "The cost each time an order is placed.",
+   "example": "QAR 100 per order."
+  },
+  {
+   "term": "Holding (carrying) cost",
+   "meaning": "The cost of keeping stock in storage.",
+   "example": "Rent, insurance, spoilage."
+  },
+  {
+   "term": "Stockout cost",
+   "meaning": "Lost sales and customers when stock runs out; not in the accounts.",
+   "example": "A customer buys from a rival."
+  },
+  {
+   "term": "Economic order quantity (EOQ)",
+   "meaning": "The order size with the lowest ordering + holding cost: √(2DS ÷ H).",
+   "example": "600 packs."
+  },
+  {
+   "term": "Lead time",
+   "meaning": "Days between placing an order and receiving it.",
+   "example": "5 days."
+  },
+  {
+   "term": "Safety stock",
+   "meaning": "Extra stock for demand jumps or late deliveries.",
+   "example": "240 − 100 = 140"
+  },
+  {
+   "term": "Reorder point",
+   "meaning": "The stock level at which we place a new order.",
+   "example": "100 + 140 = 240"
+  },
+  {
+   "term": "ABC analysis",
+   "meaning": "Sorting items by annual consumption value into A, B and C.",
+   "example": "Phones = A."
+  },
+  {
+   "term": "Annual consumption value",
+   "meaning": "Cost per unit × units used per year.",
+   "example": "2,000 × 150 = 300,000"
+  },
+  {
+   "term": "Just-in-time (JIT)",
+   "meaning": "Receiving goods only when they are needed.",
+   "example": "100 frames each week."
+  },
+  {
+   "term": "Dropshipping",
+   "meaning": "The supplier ships directly to our customer; we hold no stock.",
+   "example": "A small online shop."
+  },
+  {
+   "term": "Cross-docking",
+   "meaning": "Moving goods from incoming to outgoing trucks without storing them.",
+   "example": "Fresh fruit to stores."
+  },
+  {
+   "term": "Decoupling inventory",
+   "meaning": "A buffer of stock between production steps.",
+   "example": "Spare painted frames."
+  },
+  {
+   "term": "Vendor managed inventory (VMI)",
+   "meaning": "The supplier manages and refills our stock.",
+   "example": "A drinks supplier fills a shop’s fridges."
+  },
+  {
+   "term": "Cycle counting",
+   "meaning": "Counting a small part of the stock on a regular schedule.",
+   "example": "One aisle a day."
+  },
+  {
+   "term": "RFID",
+   "meaning": "Radio tags that can be read from a distance.",
+   "example": "Scanning a whole pallet at once."
+  },
+  {
+   "term": "Inventory turnover",
+   "meaning": "How many times stock is sold and replaced in a year: COGS ÷ average inventory.",
+   "example": "8 times."
+  },
+  {
+   "term": "Fill rate",
+   "meaning": "% of orders filled completely the first time.",
+   "example": "95%."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Too little inventory can cause…",
+   "options": [
+    "high storage costs",
+    "stockouts and lost sales",
+    "more insurance",
+    "goods going out of date"
+   ],
+   "answer": 1,
+   "why": "Too little stock means empty shelves and lost sales."
+  },
+  {
+   "q": "Spare parts and cleaning supplies for a factory are…",
+   "options": [
+    "raw materials",
+    "finished goods",
+    "MRO",
+    "WIP"
+   ],
+   "answer": 2,
+   "why": "They support production but are not part of the product: MRO."
+  },
+  {
+   "q": "Insurance and rent for a warehouse full of stock are…",
+   "options": [
+    "ordering costs",
+    "holding costs",
+    "stockout costs",
+    "procurement costs"
+   ],
+   "answer": 1,
+   "why": "Costs of keeping stock are holding (carrying) costs."
+  },
+  {
+   "q": "D = 1,000, S = QAR 20, H = QAR 1. What is the EOQ?",
+   "options": [
+    "100",
+    "200",
+    "400",
+    "20"
+   ],
+   "answer": 1,
+   "why": "2 × 1,000 × 20 = 40,000; ÷ 1 = 40,000; √40,000 = 200."
+  },
+  {
+   "q": "EOQ = 400 units. What is the average stock?",
+   "options": [
+    "400",
+    "800",
+    "200",
+    "100"
+   ],
+   "answer": 2,
+   "why": "Average stock = EOQ ÷ 2 = 200."
+  },
+  {
+   "q": "Max daily sales 12, max lead time 10; average daily sales 8, average lead time 6. Safety stock?",
+   "options": [
+    "120",
+    "48",
+    "72",
+    "20"
+   ],
+   "answer": 2,
+   "why": "12 × 10 = 120; 8 × 6 = 48; 120 − 48 = 72."
+  },
+  {
+   "q": "An item costs QAR 5 and 4,000 are used a year. Annual consumption value?",
+   "options": [
+    "QAR 800",
+    "QAR 4,005",
+    "QAR 20,000",
+    "QAR 2,000"
+   ],
+   "answer": 2,
+   "why": "5 × 4,000 = 20,000."
+  },
+  {
+   "q": "Goods move from incoming trucks straight to outgoing trucks. This is…",
+   "options": [
+    "dropshipping",
+    "cross-docking",
+    "bulk buying",
+    "VMI"
+   ],
+   "answer": 1,
+   "why": "No storage in between: cross-docking."
+  },
+  {
+   "q": "The supplier checks our stock and refills it. This is…",
+   "options": [
+    "JIT",
+    "VMI",
+    "decoupling",
+    "spot checking"
+   ],
+   "answer": 1,
+   "why": "Vendor managed inventory: the supplier manages our stock."
+  },
+  {
+   "q": "Counting one aisle of the warehouse every day is…",
+   "options": [
+    "a physical count",
+    "cycle counting",
+    "spot checking",
+    "RFID"
+   ],
+   "answer": 1,
+   "why": "Small parts counted regularly: cycle counting."
+  },
+  {
+   "q": "COGS QAR 600,000, average inventory QAR 150,000. Inventory turnover?",
+   "options": [
+    "4 times",
+    "450,000",
+    "0.25 times",
+    "6 times"
+   ],
+   "answer": 0,
+   "why": "600,000 ÷ 150,000 = 4 times a year."
+  },
+  {
+   "q": "300 orders, 285 filled completely. Fill rate?",
+   "options": [
+    "15%",
+    "95%",
+    "85%",
+    "105%"
+   ],
+   "answer": 1,
+   "why": "285 ÷ 300 × 100 = 95%."
+  }
+ ],
+ "workbook": {
+  "intro": "Every task follows the Session 5 slides. Tap or type your answers, then press Check. Your first check is your score. Then write tasks A to C and submit.",
+  "tasks": [
+   {
+    "id": "T1",
+    "type": "match",
+    "slide": 4,
+    "stage": "Make",
+    "title": "Four types of inventory",
+    "intro": "A juice factory: match each item to its type.",
+    "items": [
+     {
+      "text": "Raw materials",
+      "answer": "Fresh oranges and empty bottles"
+     },
+     {
+      "text": "Work-in-progress (WIP)",
+      "answer": "Juice being mixed in the tank"
+     },
+     {
+      "text": "Finished goods",
+      "answer": "Sealed juice bottles in boxes"
+     },
+     {
+      "text": "MRO",
+      "answer": "Spare parts for the filling machine"
+     }
+    ]
+   },
+   {
+    "id": "T2",
+    "type": "pick",
+    "slide": 5,
+    "stage": "Make",
+    "title": "Which cost is it?",
+    "intro": "Ordering, holding or stockout cost?",
+    "options": [
+     "Ordering cost",
+     "Holding cost",
+     "Stockout cost"
+    ],
+    "items": [
+     {
+      "text": "Insurance for the stock in the warehouse",
+      "answer": "Holding cost"
+     },
+     {
+      "text": "Shipping charge paid for each delivery",
+      "answer": "Ordering cost"
+     },
+     {
+      "text": "A customer buys from a rival because our shelf is empty",
+      "answer": "Stockout cost"
+     },
+     {
+      "text": "Yoghurt that expires before it is sold",
+      "answer": "Holding cost"
+     },
+     {
+      "text": "Staff time to prepare and pay each purchase order",
+      "answer": "Ordering cost"
+     },
+     {
+      "text": "A lost future customer after a stockout",
+      "answer": "Stockout cost"
+     }
+    ]
+   },
+   {
+    "id": "T3",
+    "type": "calc",
+    "slide": "6–7",
+    "stage": "Make",
+    "title": "Economic order quantity",
+    "intro": "Yearly demand D = **2,000** units · cost per order S = **QAR 50** · holding cost H = **QAR 5** per unit per year.",
+    "items": [
+     {
+      "text": "What is the EOQ?",
+      "answer": 200,
+      "tol": 0.5,
+      "unit": "units",
+      "why": "2 × 2,000 × 50 = 200,000; ÷ 5 = 40,000; √40,000 = 200"
+     },
+     {
+      "text": "How many orders per year?",
+      "answer": 10,
+      "tol": 0.05,
+      "unit": "orders",
+      "why": "2,000 ÷ 200 = 10"
+     },
+     {
+      "text": "Yearly ordering cost?",
+      "answer": 500,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "10 × 50 = 500"
+     },
+     {
+      "text": "Yearly holding cost?",
+      "answer": 500,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "Average stock 200 ÷ 2 = 100; 100 × 5 = 500"
+     },
+     {
+      "text": "Total yearly inventory cost?",
+      "answer": 1000,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "500 + 500 = 1,000 (ordering = holding ✓)"
+     }
+    ]
+   },
+   {
+    "id": "T4",
+    "type": "calc",
+    "slide": "8–9",
+    "stage": "Make",
+    "title": "Safety stock and reorder point",
+    "intro": "A pharmacy sells on average **40** packs a day (up to **60**). Delivery usually takes **3** days (up to **5**).",
+    "items": [
+     {
+      "text": "Maximum units needed?",
+      "answer": 300,
+      "tol": 0.5,
+      "unit": "packs",
+      "why": "60 × 5 = 300"
+     },
+     {
+      "text": "Average units needed?",
+      "answer": 120,
+      "tol": 0.5,
+      "unit": "packs",
+      "why": "40 × 3 = 120"
+     },
+     {
+      "text": "Safety stock?",
+      "answer": 180,
+      "tol": 0.5,
+      "unit": "packs",
+      "why": "300 − 120 = 180"
+     },
+     {
+      "text": "Reorder point?",
+      "answer": 300,
+      "tol": 0.5,
+      "unit": "packs",
+      "why": "120 + 180 = 300"
+     }
+    ]
+   },
+   {
+    "id": "T5",
+    "type": "calc",
+    "slide": 10,
+    "stage": "Make",
+    "title": "ABC analysis",
+    "intro": "A beauty shop. Calculate each annual consumption value (cost × units per year).",
+    "items": [
+     {
+      "text": "Perfume: QAR 300 × 400 a year",
+      "answer": 120000,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "300 × 400 = 120,000 → class A"
+     },
+     {
+      "text": "Body lotion: QAR 40 × 1,000 a year",
+      "answer": 40000,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "40 × 1,000 = 40,000 → class B"
+     },
+     {
+      "text": "Soap: QAR 5 × 2,000 a year",
+      "answer": 10000,
+      "tol": 0.5,
+      "unit": "QAR",
+      "why": "5 × 2,000 = 10,000 → class C, even though most units are sold"
+     }
+    ]
+   },
+   {
+    "id": "T6",
+    "type": "pick",
+    "slide": "11–13",
+    "stage": "Make",
+    "title": "Which technique?",
+    "intro": "Choose the best technique for each situation.",
+    "options": [
+     "Just-in-time (JIT)",
+     "Bulk buying",
+     "Dropshipping",
+     "Cross-docking",
+     "Decoupling inventory",
+     "VMI"
+    ],
+    "items": [
+     {
+      "text": "A new online shop with no money for a warehouse",
+      "answer": "Dropshipping"
+     },
+     {
+      "text": "Fresh vegetables arriving at a centre and leaving for 20 supermarkets the same hour",
+      "answer": "Cross-docking"
+     },
+     {
+      "text": "Canned tomatoes with a long shelf life and steady demand, at a lower price per can",
+      "answer": "Bulk buying"
+     },
+     {
+      "text": "A car factory with very reliable suppliers receiving parts each day exactly as needed",
+      "answer": "Just-in-time (JIT)"
+     },
+     {
+      "text": "Spare painted frames kept so assembly continues if the paint machine breaks",
+      "answer": "Decoupling inventory"
+     },
+     {
+      "text": "A drinks company checks and refills a hypermarket’s fridges itself",
+      "answer": "VMI"
+     }
+    ]
+   },
+   {
+    "id": "T7",
+    "type": "calc",
+    "slide": "16–19",
+    "stage": "Make",
+    "title": "Inventory KPIs",
+    "intro": "Type % answers as a number (e.g. 95). Round days to 1 decimal.",
+    "items": [
+     {
+      "text": "COGS QAR 600,000; average inventory QAR 100,000. Inventory turnover?",
+      "answer": 6,
+      "tol": 0.05,
+      "unit": "times",
+      "why": "600,000 ÷ 100,000 = 6"
+     },
+     {
+      "text": "Days on hand for that turnover?",
+      "answer": 60.8,
+      "tol": 0.1,
+      "unit": "days",
+      "why": "365 ÷ 6 = 60.8"
+     },
+     {
+      "text": "400 orders; 380 filled completely. Fill rate?",
+      "answer": 95,
+      "tol": 0.05,
+      "unit": "%",
+      "why": "380 ÷ 400 × 100 = 95%"
+     },
+     {
+      "text": "250 orders; 10 on backorder. Backorder rate?",
+      "answer": 4,
+      "tol": 0.05,
+      "unit": "%",
+      "why": "10 ÷ 250 × 100 = 4%"
+     },
+     {
+      "text": "Holding cost QAR 18,000; inventory value QAR 120,000. Carry cost?",
+      "answer": 15,
+      "tol": 0.05,
+      "unit": "%",
+      "why": "18,000 ÷ 120,000 × 100 = 15%"
+     }
+    ]
+   }
+  ],
+  "written": [
+   {
+    "id": "A",
+    "slide": 4,
+    "title": "Inventory at your workplace",
+    "prompt": "Give one example of each type of inventory (raw materials, WIP, finished goods, MRO) from your workplace or a business you know. Which type causes the most problems, and why?",
+    "frame": "“Raw: ___. WIP: ___. Finished: ___. MRO: ___. The biggest problem is ___ because ___.”"
+   },
+   {
+    "id": "B",
+    "slide": 10,
+    "title": "Your own ABC analysis",
+    "prompt": "Choose three items from a shop or warehouse you know. Estimate the cost per unit and the units per year, calculate the annual consumption values, and classify them A, B and C. How would you control the A item?",
+    "frame": "“Item 1: ___ × ___ = ___ (A). Item 2: ___ (B). Item 3: ___ (C). For the A item I would ___.”"
+   },
+   {
+    "id": "C",
+    "slide": 18,
+    "title": "Improve a KPI",
+    "prompt": "A shop has a fill rate of 85% and a backorder rate of 15%. Recommend two actions from this session to improve them, and explain why each will help.",
+    "frame": "“I recommend 1) ___ because ___ and 2) ___ because ___.”"
+   }
+  ]
+ },
+ "exit": {
+  "questions": [
+   {
+    "id": "e1",
+    "kind": "short",
+    "prompt": "One thing I learned today:"
+   },
+   {
+    "id": "e2",
+    "kind": "short",
+    "prompt": "One thing that is still not clear:"
+   },
+   {
+    "id": "e3",
+    "kind": "choice",
+    "prompt": "How confident are you with today's topic?",
+    "options": [
+     "1 – Not yet",
+     "2",
+     "3",
+     "4",
+     "5 – Very confident"
+    ]
+   }
+  ]
+ }
+}
